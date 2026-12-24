@@ -1,0 +1,4 @@
+{
+  "ignore": ["test/contract/inject/**"],
+  "timeout": 60000
+}

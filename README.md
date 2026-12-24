@@ -18,6 +18,15 @@ External tests for ESLint plugin @admc.com/eslint-plugin-sn
     npm test
 ```
 
+## Contract tests
+Tests in `test/contract/` check exit values, stdout and stderr for all output modes and for failure
+conditions.  They are included in `npm test`.  To run only these:
+```
+    npm run test:contract
+```
+Titles containing `[bug in 3.20.3]` are expected to fail until eslint-plugin-sn 3.21.0.
+Set env variable `SN_PLUGIN_DIR` to run these against some other copy of the plugin.
+
 ## Compare reports to the baseline
 The tests check only exit values.  To also reveal changed messages, line numbers or preprocessing:
 ```
