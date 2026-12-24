@@ -154,6 +154,19 @@ defineCases("Independence from other configuration", [
         files: { ...bad, ".eslintignore": "*\n" },
         args: ["sys_script/a.js"],
         expect: { status: 1, stdout: /no-gs-now/ },
+    }, {
+        title: "R26 ignorePatterns in the RC file can't make rejected source succeed",
+        bug: true,
+        rc: { ...DEFAULT_RC, ignorePatterns: ["*.js"] },
+        files: bad,
+        args: ["sys_script/a.js"],
+        expect: { status: 1, stdout: /no-gs-now/ },
+    }, {
+        title: "R26 a dot file, which ESLint always ignores, can't succeed",
+        bug: true,
+        files: { "sys_script/.a.js": BAD },
+        args: ["-c", "sys_script/.a.js"],
+        expect: { status: 254, stdout: "", stderr: /\.a\.js/ },
     },
 ]);
 

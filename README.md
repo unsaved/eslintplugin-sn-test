@@ -32,8 +32,9 @@ The tests check only exit values.  To also reveal changed messages, line numbers
 ```
     npm run baseline
 ```
-This compares the installed eslint-plugin-sn to `reportBaseline.json`, and exits with 1 if anything
-differs.  After reviewing intended differences, or adding samples, save new results with
+This compares the installed eslint-plugin-sn (or the copy in `SN_PLUGIN_DIR`) to
+`reportBaseline.json`, and exits with 1 if anything differs.  After reviewing intended differences,
+or adding samples, save new results with
 `npm run baseline:update`.
 
 ## Development
