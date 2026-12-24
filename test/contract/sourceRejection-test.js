@@ -114,6 +114,15 @@ defineCases("Accepted and rejected source", [
         files: { "sys_script/a.js": "// nothing here\n" },
         args: ["-I", "sys_script/a.js"],
         expect: { status: 0, stdout: "0\n0\n0\n" },
+    }, {
+        title: "R28 -I line count omits lines with only a // comment, but not trailing comments",
+        bug: true,
+        files: {
+            "sys_script/a.js":
+              '// top\ngs.print("http://x");  // trailing\n    // indented\n// next\ngs.print("y");\n',
+        },
+        args: ["-I", "sys_script/a.js"],
+        expect: { status: 0, stdout: "0\n0\n2\n" },
     },
 ]);
 
