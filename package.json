@@ -7,7 +7,7 @@
     "test1": "DEBUG=true mocha",
     "snLint": "snLint -d",
     "setup": "snLint -g . && populateTest.bash -v",
-    "lint": "eslint"
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
