@@ -1,0 +1,1 @@
+gs.log([1, 2].includes(1) ? class {}.name : "none", "CloneCleanup");
