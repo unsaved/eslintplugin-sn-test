@@ -42,6 +42,17 @@ cases.push({
     args: ["-c", "-r", "sys_script/a.js"],
     expect: { status: MAX_COUNT, stdout: /256 problems \(0 errors, 256 warnings\)/ },
 }, {
+    title: "R15 -c counts warnings that --max-warnings rejects",
+    bug: true,
+    files: { "sys_script/a.js": findings(3) },
+    args: ["-c", "-L", "(--max-warnings,2)", "sys_script/a.js"],
+    expect: { status: 3, stdout: /0 errors, 3 warnings/ },
+}, {
+    title: "R15 -c doesn't count warnings that --max-warnings allows",
+    files: { "sys_script/a.js": findings(3) },
+    args: ["-c", "-L", "(--max-warnings,3)", "sys_script/a.js"],
+    expect: { status: 0, stdout: /0 errors, 3 warnings/ },
+}, {
     title: "R15 256 findings in one file without -c",
     rc: RC,
     files: { "sys_script/a.js": findings(256) },
