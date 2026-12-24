@@ -1,0 +1,3964 @@
+{
+ "version": "3.20.3",
+ "samples": {
+  "0scripts/all/sp_widget.client_script/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "api.controller=function() {",
+    "  // This is as close as can get to OOTB while not failing more basic rules that we don't",
+    "  // want to test for here.",
+    "  /* eslint-disable no-var,no-unused-vars */",
+    "  /* widget controller */",
+    "  var c = this;",
+    "};",
+    ""
+   ]
+  },
+  "0scripts/all/sp_widget.client_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "api.controller=function($scope) {",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tconsole.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "0scripts/all/sp_widget.client_script/injections.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "api.controller=function($document, $interval, $location, $timeout, $window) {",
+    "\tconsole.info(\"document\", $document);",
+    "\tconsole.info(\"interval\", $interval);",
+    "\tconsole.info(\"location\", $location);",
+    "\tconsole.info(\"timeout\", $timeout);",
+    "\tconsole.info(\"window\", $window);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "0scripts/all/sp_widget.link/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function link(scope, element, attrs, controller) {  // eslint-disable-line no-unused-vars",
+    "  ",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sp_widget.link/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ (scope) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    const fName = \"splink/\" + scope.widget.id + \":\" + scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"scope\", scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tscope.pneu = \"new string\";",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sp_widget.link/injections.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    const $document = $injector.get(\"$document\");",
+    "    const $interval = $injector.get(\"$interval\");",
+    "    const $location = $injector.get(\"$location\");",
+    "    const $timeout = $injector.get(\"$timeout\");",
+    "    const $window = $injector.get(\"$window\");",
+    "\tconsole.info(\"document\", $document);",
+    "\tconsole.info(\"interval\", $interval);",
+    "\tconsole.info(\"location\", $location);",
+    "\tconsole.info(\"timeout\", $timeout);",
+    "\tconsole.info(\"window\", $window);",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sys_script_validator/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function validate() {",
+    "    const msg = \"client log\";",
+    "    console.info(msg);",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sys_script_validator/noInterp.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function validate() {",
+    "    const msg = \"client log\";",
+    "    console.info(\"Message: \" + msg);",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ui_action.client_script_v2/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"iso script\");",
+    "function onClick(frm) {",
+    "    return typeof frm === \"string\";",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ui_context_menu/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"The built-in variables are g_list \" + g_list + \", g_fieldName (\"",
+    "  + g_fieldName + \"), g_sysId \" + g_sysId);",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ui_page.client_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function cancel() {",
+    "    const c = gel('cancelled');",
+    "    c.value = \"true\";",
+    "    GlideDialogWindow.get().destroy();",
+    "    return false;",
+    "}",
+    "",
+    "function ok() {",
+    "    return true;",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ui_script/curlyrefComment.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "//  A ${curly + 3} expression in a comment",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ui_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line prefer-template",
+    "console.info(location + ` now in  multi-line",
+    "backtick string`);",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFn.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // Header comment",
+    "({a, b}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnBodyShortcut1L.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// a comment",
+    "({a, b}) => console.info(`About ${a}`) || console.info(`About ${b}`)  // eslint-disable-line no-unused-expressions, max-len, semi",
+    "/* multi",
+    " * line */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnBodyShortcutML.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // comment",
+    "({a, b}) =>  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`About ${a}`) ||",
+    "    console.info(`About ${b}`)",
+    "/* multi line*/",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnEmptyParam1L.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line no-empty-pattern",
+    "({}) => { console.info(\"No params\"); }  // eslint-disable-line no-unused-expressions, max-len, semi",
+    "",
+    "/* post comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnEmptyParamML.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // eslint-disable-next-line no-empty-pattern",
+    "({}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(\"No params\");",
+    "}",
+    "",
+    "/* post",
+    " * comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnNoParams1L.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "() => { console.info(\"No params\"); }  // eslint-disable-line no-unused-expressions, max-len, semi",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnNoParamsML.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ /* pre",
+    " * comment",
+    " */",
+    "() => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(\"No params\");",
+    "}",
+    "/* post",
+    " * comment",
+    " */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowFnNoParen.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // Header comment",
+    "a => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/arrowNoParam.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // Header comment",
+    "() => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/tradCompleteAnonyFn.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// Header comment",
+    "(function({a, b}) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "})  // eslint-disable-line semi, max-len",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/tradIncompleteAnonyFn.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// Header comment",
+    "(function({a, b}) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "}",
+    "/* Tail comment */",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script/traditionalFn.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint no-unused-vars: [\"error\", { \"varsIgnorePattern\": \"fx\" }] */",
+    "function fx({a, b}) {",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script_include/arrowExtraParam.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ ({a, b}, c, d) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a} and ${b} and ${c} and ${d}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_client_script_include/tradExtraParam.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint no-unused-vars: [\"error\", { \"varsIgnorePattern\": \"fx\" }] */",
+    "function fx({a, b}, c) {",
+    "    console.info(`Something about ${a} and ${b} and ${c}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_data_broker_scriptlet/backticks.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\tconsole.info(`getCappedProp:brokerscr input (${iput.propertyName})`);",
+    "\treturn (iput.propertyName + iput.propertyName).toUpperCase();",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/all/sys_ux_data_broker_scriptlet/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\treturn (iput.propertyName + iput.propertyName).toUpperCase();",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/custom_alt/custom_table/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"Helo world\", \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global-es12/sys_script_include/gmstatic.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "class gmstatic /* eslint-disable-line no-redeclare, no-unused-vars, max-len */ extends AbstractAjaxProcessor {",
+    "    static CLASSNAME = \"sc\";",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/global-es12/sys_security_acl/snc.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(typeof SNC.CanonicalName, \"logSrc\");",
+    ""
+   ]
+  },
+  "0scripts/global-es12/sys_ui_action.script/actionVar.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(action.getGlideURI(), \"src\");",
+    "gs.log(v, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global-es12/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/background/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var v = \"vee\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"BG\");",
+    ""
+   ]
+  },
+  "0scripts/global/cert_audit/grValidate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var gr = new GlideRecord(\"sys_script_fix\");",
+    "gr.setLimit(1);",
+    "if (gr.next()) gs.log(\"Got sys_script_fix \" + gr.sys_id, \"src\");",
+    "gr.setValue(\"someField\", \"someVal\");",
+    "if (!gr.update()) throw new Error(\"update failed\");",
+    ""
+   ]
+  },
+  "0scripts/global/clone_cleanup_script/good.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "0scripts/global/sp_widget.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.log(\"Set datum for client\", \"src\");",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/global/sys_atf_step_config.description_generator/expr.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "\"I am \" + gs.getUserName();",
+    ""
+   ]
+  },
+  "0scripts/global/sys_atf_step_config.description_generator/nice.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    return \"I am \" + gs.getUserName();",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/global/sys_atf_step_config.description_generator/scopedExpr.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "\"BACKTICK_REPLACEMENT\";",
+    ""
+   ]
+  },
+  "0scripts/global/sys_atf_step_config.step_execution_generator/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function executeStep(inputs, outputs, stepResult, timeout) {",
+    "    gs.log(\"Input params: \" + inputs + \" / \" + outputs + \" / \" + stepResult + \" / \" + timeout,",
+    "      \"testing\");",
+    "}(inputs, outputs, stepResult, timeout));",
+    ""
+   ]
+  },
+  "0scripts/global/sys_atf_step_config.step_execution_generator/nice.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(inputs, outputs, stepResult, timeout) {",
+    "    gs.log(\"Input params: \" + inputs + \" / \" + outputs + \" / \" + stepResult + \" / \" + timeout,",
+    "      \"src\");",
+    "})(inputs, outputs, stepResult, timeout);",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "var varsAreAllowed;",
+    "var con = \"a val\";",
+    "// Test availability of global vars from the different component lists:",
+    "gs.log(\"a message\", \"a source\");  // coreServerObjects.txt",
+    "gs.log(SNC.CMDBUtil.getTables0(\"sys_db_object\"), \"src\");  // directly in exports.js",
+    "gs.log(Object.keys(new sn_codesearch.CodeSearch()).length, \"src\");  // SIScopes",
+    "",
+    "varsAreAllowed = \"a val\";",
+    "gs.log(varsAreAllowed, \"2nd\");",
+    "",
+    "con += \"addition\";  // Can't test for var changes",
+    "gs.log(con, \"2nd\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script/noIifeNoVar.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"here without IIFE\", \"blaine\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script/noVarOnTop.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "// Test availability of global vars from the different component lists:",
+    "gs.log(\"a message\", \"a source\");  // coreServerObjects.txt",
+    "gs.log(SNC.CMDBUtil.getTables0(\"sys_db_object\"), \"src\");  // directly in exports.js",
+    "gs.log(Object.keys(new sn_codesearch.CodeSearch()).length, \"src\");  // SIScopes",
+    "",
+    "var varsAreAllowed = \"a val\";",
+    "gs.log(varsAreAllowed, \"2nd\");",
+    "",
+    "var con = \"a val\";",
+    "con += \"addition\";  // Can't test for var changes",
+    "gs.log(con, \"2nd\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script/sane.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"Hello world\", \"sane.js\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script_include/createOtherClass.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// This passes test because we assign to the new class.",
+    "// This is how SI classes are generally instantiated on SN, because this",
+    "// is how the auto-generated code templates do it.",
+    "var OtherAjaxProcessor = Class.create();",
+    " ",
+    "OtherAjaxProcessor.prototype = Object.extendsObject(AbstractAjaxProcessor, {",
+    "    type: \"OtherAjaxProcessor\",",
+    "\t_getStringParam: function() {",
+    "        return undefined;",
+    "    },",
+    "});",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script_include/createSameFn.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function createSameFn /* eslint-disable-line no-redeclare, no-unused-vars, max-len */() {",
+    "    return 7;",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script_include/nestedVar.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "for (var i = 0; i < 10; i++) gs.log(i, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script_include/snThis.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var CodeQuality = Class.create();",
+    "CodeQuality.prototype = {",
+    "    initialize: function() {",
+    "        this.consTime = new Date();",
+    "    },",
+    "",
+    "    type: 'CodeQuality'",
+    "};",
+    ""
+   ]
+  },
+  "0scripts/global/sys_script_include/snglobal.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function snglobal /* eslint-disable-line no-redeclare, no-unused-vars, max-len */() {  ",
+    "    return sn !== null;",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/global/sys_security_acl/currentValidate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "if (!current.update()) gs.logError(\"updated failed\", \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_security_acl/snc.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(typeof SNC.CanonicalName, \"logSrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_ui_action.condition/es12cond.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.log(\"Pre\", \"src\");",
+    "    return gs !== null;",
+    "})()",
+    ""
+   ]
+  },
+  "0scripts/global/sys_ui_action.script/actionVar.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(action.getGlideURI(), \"src\");",
+    "gs.log(v, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script.condition/multiline.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"testing 123\", \"src\")",
+    "|| gs.log(\"2nd  line\", \"src\")",
+    "|| true",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-0p.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var combine = function() {",
+    "    var intP1 = 1;  // eslint-disable-line no-unused-vars",
+    "    var intP2 = \"two\";  // eslint-disable-line no-unused-vars",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "};",
+    "gs.log(combine(), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-0pimpl.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var combine = function() {",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "};",
+    "gs.log(combine(), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-1line.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line no-unused-vars",
+    "var combine = function(p1,p2) { var q1 = p1; var q2 = p2; return \"BACKTICK_REPLACEMENT\"; }; gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-iife.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log((function(p1, p2) {",
+    "    var inP1 = p1;  // eslint-disable-line no-unused-vars",
+    "    var inP2 = p2;  // eslint-disable-line no-unused-vars",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "})(1, \"two\"), \"logSrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-iifeimpl1line.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log((function(p1, p2) { return \"BACKTICK_REPLACEMENT\"; })(1, \"two\"), \"logsrc\");  // eslint-disable-line no-unused-vars",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-impl.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line no-unused-vars",
+    "var combine = function(p1, p2) { return \"BACKTICK_REPLACEMENT\"; };",
+    "gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-impl1line.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line no-unused-vars",
+    "var combine = function(p1, p2) { return \"BACKTICK_REPLACEMENT\"; }; gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-implmline.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable no-unused-vars */",
+    "var combine",
+    "  =",
+    "  function(p1, p2) { return \"BACKTICK_REPLACEMENT\"; };",
+    "/* eslint-enable no-unused-vars */",
+    "gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-mline.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var",
+    "  combine",
+    "  =",
+    "  function(p1,",
+    "  p2) {",
+    "    var intP1 = p1;  // eslint-disable-line no-unused-vars",
+    "    var intP2 = p2;  // eslint-disable-line no-unused-vars",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "}",
+    ";",
+    "gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-nestedshortcut1line.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log([].every(function(sysId) { return [].includes(sysId); }), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-nestedshortcutmline.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var a = [].every(function(sysId) { return [\"one\", \"two\"].includes(sysId); }",
+    ");",
+    "gs.log(a, \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow-shortcut1line.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var afn = function(c) { return \"one\".includes(c); };",
+    "gs.log(afn,\"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/arrow.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var combine = function(p1, p2) {",
+    "    var inP1 = p1;  // eslint-disable-line no-unused-vars",
+    "    var inP2 = p2;  // eslint-disable-line no-unused-vars",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "};",
+    "gs.log(combine(1, \"two\"), \"logsrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/backtick.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var c = \"A constant\";  // eslint-disable-line no-unused-vars",
+    "gs.log(\"BACKTICK_REPLACEMENT\"",
+    ", \"logSrc\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/curDirectSysid.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"Sys id: \" + current.sys_id, \"fn\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysauto_script/grValidate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var gr = new GlideRecord(\"sys_script_fix\");",
+    "gr.setLimit(1);",
+    "if (gr.next()) gs.log(\"Got sys_script_fix \" + gr.sys_id, \"src\");",
+    "gr.setValue(\"someField\", \"someVal\");",
+    "if (!gr.update()) throw new Error(\"update failed\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysevent_in_email_action/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {",
+    "    logger.log(\"Input params: \" + current + \" / \" + event + \" / \" + email + \" / \" + classifier);",
+    "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "0scripts/global/sysevent_script_action/GRS.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var grs = new GlideRecordSecure(\"sys_db_object\");",
+    "gs.log(grs.getRowCount() + \" db objects\", \"src\");",
+    ""
+   ]
+  },
+  "0scripts/global/sysevent_script_action/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.log(event, \"src\");",
+    ""
+   ]
+  },
+  "0scripts/iso/catalog_script_client/noInterp.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"TABLE: \" + g_form.getTableName());",
+    ""
+   ]
+  },
+  "0scripts/iso/catalog_ui_policy.script_false/console.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"client log\");",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_script_client/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"four\";",
+    "const dblr = v=>{return v+v;};",
+    "",
+    "function onLoad(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */) {",
+    "    console.info(\"I am here in onLoad\");",
+    "}",
+    "",
+    "v = dblr(v);",
+    "console.info(v, new URL(\"https://cnn.com/\"));",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_script_client/onChangeIsLoading.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function onChange(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */control, oldValue, newValue, isLoading, isTemplate) {",
+    "    if (isLoading || newValue === '') {",
+    "        return;",
+    "    }",
+    "    console.info(\"All is well\");",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_script_client/onLoadIsLoading.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function onLoad(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */control, oldValue, newValue, isLoading, isTemplate) {",
+    "    if (isLoading || newValue === '') {",
+    "        return;",
+    "    }",
+    "    console.info(\"All is well\");",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_script_client/onLoadNoLoading.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function onLoad(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */) {",
+    "    console.info(\"All is well\");",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"iso script\");",
+    ""
+   ]
+  },
+  "0scripts/iso/sys_ui_policy.script_true/onCondition.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "function onCondition() { console.info(\"Running fn\"); }",
+    ""
+   ]
+  },
+  "0scripts/iso_global-es12/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"src\");",
+    "console.info(v);",
+    ""
+   ]
+  },
+  "0scripts/iso_global/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let u = \"initial\";",
+    "u += \"suffix\";",
+    "var v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"src\");",
+    "console.info(u);",
+    ""
+   ]
+  },
+  "0scripts/iso_scoped-es5/sys_ui_action.script/actionVar.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(action.getGlideURI());",
+    ""
+   ]
+  },
+  "0scripts/iso_scoped-es5/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    "console.info(\"client log\");",
+    ""
+   ]
+  },
+  "0scripts/noniso/sys_script_client/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"four\";",
+    "const dblr = v=>{return v+v;};",
+    "",
+    "function onLoad(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */) {",
+    "    console.info(\"Here in onLoad\");",
+    "}",
+    "",
+    "v = dblr(v);",
+    "console.info(window.name, v, jQuery(\"body\").length, document.URL);",
+    ""
+   ]
+  },
+  "0scripts/noniso/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(window.height);",
+    ""
+   ]
+  },
+  "0scripts/noniso/sys_ui_policy.script_false/window.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "0scripts/noniso_global-es12/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"src\");",
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "0scripts/noniso_global/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let u = \"intial\";",
+    "u += \"suffix\";",
+    "var v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(u, \"src\");",
+    "gs.log(v, \"src\");",
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "0scripts/noniso_scoped-es5/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/background/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "let v = \"vee\";",
+    "v += \"suffix\";",
+    "console.info(\"BG\", v);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sp_widget.script/arrow.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(() => {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.info(\"Set datum for client\" + input.datum);",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sp_widget.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.info(\"Set datum for client\" + input.datum);",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sp_widget.script/noInterp.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.info(\"Set datum for client to (\" + input.data + ')');",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_atf_step_config.step_execution_generator/nice.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(() => {",
+    "    // eslint-disable-next-line array-callback-return",
+    "    [\"u_a\", \"u_b\", \"u_c\"].forEach(n => outputs[n] = inputs[n]);",
+    "})(inputs, outputs, stepResult, timeout);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_script/arrowIife.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(current => {",
+    "    let pneu = 3;",
+    "    pneu++;",
+    "",
+    "    gs.info(`job '${current.dscheduler.getRefRecord().name}' ${pneu}`);",
+    "})(current, previous);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "const dbl = v => v+v;",
+    "let x = 3;",
+    "x++;",
+    "gs.info(`double x is '${dbl(x)}'`);",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_script_include/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "",
+    "const dbl = v => v+v;",
+    "let x = 3;",
+    "x++;",
+    "gs.info(`double x is '${dbl(x)}'`);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_script_include/grCountThenInterate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "",
+    "const g = new GlideRecord();",
+    "if (g.getRowCount() > 1) while (g._next()) gs.info(`Next ${g.sys_id}`);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_script_include/sstatic.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "class sstatic /* eslint-disable-line no-redeclare, no-unused-vars, max-len */ extends global.AbstractAjaxProcessor {",
+    "    static CLASSNAME = \"sc\";",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_security_acl/unusedExpr.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "true;",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_ui_action.condition/multiline.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(() => {",
+    "    gs.info(\"Pre\");",
+    "    try {",
+    "        if (gs !== null) throw new Error(\"Forced error\");",
+    "        gs.info(\"Mid\");",
+    "    } catch (e) {",
+    "        gs.error(`Caught: ${e}`);",
+    "        return false;",
+    "    }",
+    "    return true;",
+    "})()",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_ux_data_broker_transform/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
+    "\treturn `${gs.getProperty(iput.propertyName)}>`;",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sys_ux_data_broker_transform/internalArrow.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyNames) return {\"error\" : \"missing property names\"};",
+    "    iput.propertyNames.forEach(p => { gs.info(`Next prop (${p})`); });",
+    "    return null;",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/scoped-es12/sysevent_in_email_action/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {",
+    "    logger.info(`Input params (${current}) (${event}) (${email}) (${classifier})`);",
+    "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sa_pattern_prepost_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(patternId, \"2nd\");",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sc_cat_item_producer/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(producer);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sp_widget.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.info(\"Set datum for client\" + input.datum);",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_processor/scopedLogging.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.debug(\"Single-param\");",
+    "    gs.info(\"Multi-{1} with {0} placeholders\", 2, \"param\");",
+    "    var dynamicMsg = \"Does not contain placeholders\";",
+    "    gs.warn(dynamicMsg, 2, \"param\");",
+    "})(g_processor, g_response, g_request);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_script/glideDateDV.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "// This is the supported replacement for obsoleted gs.now() function:",
+    "gs.info(\"Today in UTF is \" + new GlideDate().getDisplayValue());",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "// Test availability of scoped vars from the different component lists:",
+    "gs.info(new sn_ws_err.NotAcceptableError(\"fake err\"));  // coreServerObjects.txt",
+    "gs.info(Object.keys(new sn_codesearch.CodeSearch()).length);  // SIScopes",
+    "",
+    "var varsAreAllowed = \"a val\";",
+    "gs.info(varsAreAllowed);",
+    "",
+    "var con = \"a val\";",
+    "con += \"addition\";  // Can't test for var changes",
+    "gs.info(con);",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_script_email/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(thing) {",
+    "    gs.info(thing);",
+    "})(email, email_action, event, current, template);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_security_acl/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "answer = true;",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_security_acl/previousValidate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "if (!previous.deleteRecord()) gs.error(\"delete failed\");",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_transform_entry/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "answer = true;",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_transform_map/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.info(\"scoped log\");",
+    "})(source, target, map, log, action===\"update\");",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_ui_action.script/console.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "console.info(\"client log\");",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_ui_action.script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_ui_page.processing_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable camelcase */",
+    "if ('false' === cancelled && !gs.nil(contractID)) {",
+    "\tvar childContractValidationResult = ContractRenewalUtils.verifyContractValidation(contractID);",
+    "\tif (childContractValidationResult.shouldAllowRenewal) {",
+    "\t\tvar requestID = new sn_itam_common.ContractRenewalUtils().createRenewRequest(contractID);",
+    "\t\tvar requestTable = sn_itam_common.ContractRenewalUtils.RENEWAL_REQUEST_TABLE;",
+    "\t\tif (gs.nil(requestID)) {",
+    "\t\t\tresponse.sendRedirect('ast_contract.do?sys_id=' + contractID);",
+    "\t\t} else {",
+    "\t\t\tresponse.sendRedirect(requestTable + '.do?sys_id=' + requestID);",
+    "\t\t}",
+    "\t} else {",
+    "\t\tgs.addErrorMessage(childContractValidationResult.message);",
+    "\t\tresponse.sendRedirect('ast_contract.do?sys_id=' + contractID);",
+    "\t}",
+    "}",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_ux_data_broker_transform/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.pattern) return {\"error\" : \"missing property pattern\"};",
+    "\treturn 45;",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sys_ws_operation/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(request.http.inputParam);",
+    "response.setStatus(200);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/sysevent_script_action/GRS.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var grs = new GlideRecordSecure(\"sys_db_object\");",
+    "gs.info(grs.getRowCount() + \" db objects\");",
+    ""
+   ]
+  },
+  "0scripts/sin_scoped-es12/sys_variable_value/sysid.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "const aSysId = \"123456789012345678901234567890ab\";",
+    "gs.info(aSysId);",
+    ""
+   ]
+  },
+  "0scripts/sss_global/sys_variable_value/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "(function(outputs, steps, params, stepResult, assertEqual) {",
+    "    gs.log(\"Input params: \" + outputs",
+    "        + \" / \" + steps + \" / \" + params + \" / \" + stepResult + \" / \" + assertEqual, \"src\");",
+    "})(outputs, steps, params, stepResult, assertEqual);",
+    ""
+   ]
+  },
+  "0scripts/sss_scoped-es12/sys_variable_value/cleanedBoilerplate.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "((outputs, steps, params, stepResult, assertEqual) => {",
+    "    gs.info(`Input params (${outputs}) (${steps}) (${params}) (${stepResult}) (${assertEqual})`);",
+    "})(outputs, steps, params, stepResult, assertEqual);",
+    ""
+   ]
+  },
+  "0scripts/sss_scoped-es12/sys_variable_value/safeNoIife.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "gs.info(`Provided functions:",
+    "${jasmine}",
+    "${describe}",
+    "${xdescribe}",
+    "${fdescribe}",
+    "${it}",
+    "${xit}",
+    "${fit}",
+    "${beforeEach}",
+    "${beforeAll}",
+    "${afterEach}",
+    "${afterAll}",
+    "${expect}",
+    "${fail}",
+    "${pending}",
+    "${spyOn}",
+    "+ input Params:",
+    "${steps}",
+    "${params}",
+    "`);",
+    ""
+   ]
+  },
+  "0scripts/sss_scoped-es12/sys_variable_value/sysid.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "((steps, params) => {",
+    "    gs.info(`Provided functions:",
+    "${jasmine}",
+    "${describe}",
+    "${xdescribe}",
+    "${fdescribe}",
+    "${it}",
+    "${xit}",
+    "${fit}",
+    "${beforeEach}",
+    "${beforeAll}",
+    "${afterEach}",
+    "${afterAll}",
+    "${expect}",
+    "${fail}",
+    "${pending}",
+    "${spyOn}",
+    "+ input Params:",
+    "${steps}",
+    "${params}",
+    "`);",
+    "    gs.info(\"123456789012345678901234567890ab\");",
+    "})(outputs, steps, params, stepResult, assertEqual);",
+    ""
+   ]
+  },
+  "0scripts/sss_scoped-es12/sys_variable_value/useGlobals.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "((steps, params) => {",
+    "    gs.info(`Provided functions:",
+    "${jasmine}",
+    "${describe}",
+    "${xdescribe}",
+    "${fdescribe}",
+    "${it}",
+    "${xit}",
+    "${fit}",
+    "${beforeEach}",
+    "${beforeAll}",
+    "${afterEach}",
+    "${afterAll}",
+    "${expect}",
+    "${fail}",
+    "${pending}",
+    "${spyOn}",
+    "+ input Params:",
+    "${steps}",
+    "${params}",
+    "`);",
+    "})(outputs, steps, params, stepResult, assertEqual);",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/gs.js",
+    "  8:2  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "api.controller=function($scope) {",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tgs.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/namedFn.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/namedFn.js",
+    "  1:1  error  See rule docs for ServiceNow and MCE's crazy requirements for controller def  @admc.com/sn/controller-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function _unused($scope) {",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tconsole.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/ootbBoilerplate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/ootbBoilerplate.js",
+    "  2:5  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "api.controller=function() {",
+    "    //Type appropriate comment here, and begin script below this doesn't matter",
+    "    console.info(\"a ok\");",
+    "};",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/setTimeout.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/setTimeout.js",
+    "  2:24  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "api.controller=function() {",
+    "\tconsole.info(\"setTo\", setTimeout);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/spaceBeforeFn.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/spaceBeforeFn.js",
+    "  1:2  error  See rule docs for ServiceNow and MCE's crazy requirements for controller def  @admc.com/sn/controller-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    " api.controller=function($scope) {",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tconsole.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/statementBeforeFn.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/statementBeforeFn.js",
+    "  2:9  error  Parsing error: Unexpected token (",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(\"helo\");",
+    "function($scope) {",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tconsole.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/window.js",
+    "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "api.controller=function() {",
+    "\tconsole.info(\"win\", window);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.client_script/windowDotTimeout.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.client_script/all/windowDotTimeout.js",
+    "  2:28  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "api.controller=function() {",
+    "\tconsole.info(\"win.setTo\", window.setTimeout);",
+    "}",
+    ";",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.link/backticks.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.link/all/backticks.js",
+    "  3:15  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ (scope) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    const wid = scope.widget.id;",
+    "\tconsole.warn(`${wid} UPDATE02`);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.link/location.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.link/all/location.js",
+    "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "\tconsole.info(\"loc\", location);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.link/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.link/all/window.js",
+    "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "\tconsole.info(\"win\", window);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sp_widget.link/windowDotLocation.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.link/all/windowDotLocation.js",
+    "  2:26  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "\tconsole.info(\"win loc\", window.location);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sys_script_validator/interpolateStr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_validator/all/interpolateStr.js",
+    "  3:18  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function validate() {",
+    "    const msg = \"client log\";",
+    "    console.info(`Message: ${msg}`);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ui_action.client_script_v2/good.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.client_script_v2/all/good.js",
+    "  3:12  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(\"iso script\");",
+    "function onClick() {",
+    "    return window.height;",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ui_context_menu/backticks.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_context_menu/all/backticks.js",
+    "  2:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "// eslint-disable-next-line max-len",
+    "console.info(`The built-in variables are g_list ${g_list}, g_fieldName (${g_fieldName}), g_sysId ${g_sysId}`);",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ui_script/backtickRef.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_script/all/backtickRef.js",
+    "  1:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(`Value is ${location}`);",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ui_script/unusedParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_script/all/unusedParams.js",
+    "  1:11  error  'unused' is defined but never used. Allowed unused args must match /^_?dummy/u  no-unused-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function(unused, good) {",
+    "    console.info(good);",
+    "})(\"badly\", \"goodly\");",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ux_client_script/arrowFnWSemi.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_client_script/all/arrowFnWSemi.js",
+    "  2:1  error  Contains at top level 1 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ // Header comment",
+    "({a, b}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "};",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ux_client_script/extraParam.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_client_script/all/extraParam.js",
+    "  2:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint no-unused-vars: [\"error\", { \"varsIgnorePattern\": \"fx\" }] */",
+    "function fx({a, b}, c) {",
+    "    console.info(`Something about ${a} and ${b} and ${c}`);",
+    "}",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ux_client_script/spuriousRootExpr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_client_script/all/spuriousRootExpr.js",
+    "  2:1  error  Contains at top level 1 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint no-unused-vars: [\"error\", { \"varsIgnorePattern\": \"fx\" }] */",
+    "const c = \"bonus\";",
+    "function fx({a, b}) {",
+    "    console.info(`Something about ${a} and ${b} and ${c}`);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/all/sys_ux_data_broker_scriptlet/tooManyParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_data_broker_scriptlet/all/tooManyParams.js",
+    "  1:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_data_broker_scriptlet needs 1 + 0  @admc.com/sn/single-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function(iput, other) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\treturn (iput.propertyName + other).toUpperCase();",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "1scripts/global-es12/sys_ui_action.script/consoleLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/global-es12/consoleLog.js",
+    "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(\"global log\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global-es12/sys_ui_action.script/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/global-es12/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"global log\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global-es12/sys_ui_action.script/var.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/global-es12/var.js",
+    "  1:1  error  Unexpected var, use let or const instead  no-var",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var v = \"initial\";",
+    "v += \"suffix\";",
+    "gs.log(v, \"logSrc\");",
+    ""
+   ]
+  },
+  "1scripts/global/clone_cleanup_script/current.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "1scripts/global/clone_cleanup_script/es6Class.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "1scripts/global/sc_cat_item_producer/otherVar.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sc_cat_item_producer/global/otherVar.js",
+    "  1:8  error  'otherVar' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(otherVar, \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global/sp_widget.script/noIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.script/global/noIife.js",
+    "  1:1  error  For sp_widget.script scriptlets you must implement top-level IIFE passing at least param(s) ''  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "if (input.datum) {",
+    "    data.datum = input.datum;",
+    "    gs.log(\"Set datum for client\", \"src\");",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/global/sp_widget.script/otherGlobal.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.script/global/otherGlobal.js",
+    "  2:9  error  'uther' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (uther.datum) {",
+    "        data.datum = 'indication';",
+    "        gs.log(\"Set datum for client\", \"src\");",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "1scripts/global/sys_atf_step_config.description_generator/es12.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_atf_step_config.description_generator/global/es12.js",
+    "  2:9  error  Parsing error: Unexpected token v",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    let v = gs.getUserName;",
+    "    return \"BACKTICK_REPLACEMENT\";",
+    "})();",
+    ""
+   ]
+  },
+  "1scripts/global/sys_atf_step_config.description_generator/nonimmedIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_atf_step_config.description_generator/global/nonimmedIife.js",
+    "  6:2  error  Non-immediate IIFE 'generateDescription'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function generateDescription() {",
+    "    // the global variable 'step' represents the current glide record",
+    "    var description = \"X\";",
+    "\treturn description;",
+    "}",
+    " generateDescription();",
+    ""
+   ]
+  },
+  "1scripts/global/sys_atf_step_config.description_generator/ootbBoilerplate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_atf_step_config.description_generator/global/ootbBoilerplate.js",
+    "  7:2  error  Non-immediate IIFE 'generateDescription'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function generateDescription() {",
+    "    // the global variable 'step' represents the current glide record",
+    "    var description = \"X\";",
+    "\t// your code here",
+    "\treturn description;",
+    "}",
+    " generateDescription();",
+    ""
+   ]
+  },
+  "1scripts/global/sys_atf_step_config.step_execution_generator/ootbBoilerplate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_atf_step_config.step_execution_generator/global/ootbBoilerplate.js",
+    "  1:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "// The inputs are a map of the variables defined in the inputs related list below.",
+    "// Inputs are consumed in the step configuration. Input",
+    "// values may be hardcoded or mapped from the outputs of a previous step.",
+    "// If a test author using your step uses mapping to pass in an output from a previous ",
+    "// test step then when referencing the input variable the mapping will be resolved ",
+    "// automatically",
+    "//  Example:",
+    "//      var myRecords = new GlideRecord(inputs.table);",
+    "//",
+    "// The outputs are a map of the variables defined in the outputs related list.",
+    "// Outputs should be set (assigned) in order to pass data out of a test step that",
+    "// can be consumed my mapping as an input to subsequent steps. ",
+    "//  Example:",
+    "//      outputs.table = gr.getRecordClassName()",
+    "//",
+    "//",
+    "// Note that inputs and outputs are strongly typed as defined in their variable definition.",
+    "// Their behavior is the same as a dictionary defined field of the same type in a table.",
+    "//",
+    "// The stepResult is a simple API for controlling the step pass/fail and logging with three",
+    "// methods:",
+    "//      stepResult.setFailed: Causes step to fail",
+    "//",
+    "//      stepResult.setSuccess: Causes step to succeed",
+    "//",
+    "//      stepResult.setOutputMessage: Log a message to step results after step executes.",
+    "//            Can only be called once or will overwrite previous ",
+    "//            message",
+    "//",
+    "// If neither setFailed or setSuccess is called the default is to succeed.",
+    "//",
+    "// Example usage of step timeout in script",
+    "//      var counter = 0;",
+    "//      // 'timeout' is a field on the step form",
+    "//      while (counter <= timeout) {",
+    "//            if (desiredOutcome) {",
+    "//                stepResult.setOutputMessage('Success!');",
+    "//                stepResult.setSuccess();",
+    "//                return;",
+    "//            }",
+    "//            counter++;",
+    "//",
+    "//            // When writing scripts in ATF, use waitOneSecond() instead of gs.sleep()",
+    "//            // since gs.sleep() may not work in non-global scopes",
+    "//            sn_atf.AutomatedTestingFramework.waitOneSecond();",
+    "//      }",
+    "//",
+    "//      // desired outcome did not occur within the timeout",
+    "//      stepResult.setOutputMessage('Failure!');",
+    "//      stepResult.setFailed();",
+    "//",
+    "(function executeStep(inputs, outputs, stepResult, timeout) {",
+    "    gs.log(\"Input params: \" + inputs + \" / \" + outputs + \" / \" + stepResult + \" / \" + timeout,",
+    "      \"src\");",
+    "}(inputs, outputs, stepResult, timeout));",
+    ""
+   ]
+  },
+  "1scripts/global/sys_processor/initEmptyString.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_processor/global/initEmptyString.js",
+    "  2:13  error  Don't use empty string to indicate 'unset'.  That's what undefined is for  @admc.com/sn/no-init-emptystring",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    var x = \"\";",
+    "    x = \"changed\";",
+    "    gs.log(x, 'src');",
+    "})(g_response, g_processor, g_request);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/brCurrentUpdate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/brCurrentUpdate.js",
+    "  2:6  error  Don't call current.update in BR scriptlets  @admc.com/sn/no-br-current-update",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "if (!current.update()) throw new Error(\"update failed\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/es6console.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/es6console.js",
+    "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.log(\"Hello world\", \"sane.js\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/fnUsestrict.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/fnUsestrict.js",
+    "  2:1  error  Strict mode is not permitted  strict",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "\"use strict\";",
+    "gs.log(\"a message\", \"a source\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/initToUndefined.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/initToUndefined.js",
+    "  2:5  error  It's not necessary to initialize 'unusedVar' to undefined  no-undef-init",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "var unusedVar = undefined;",
+    "if (!unusedVar) gs.log(\"notset\", \"2nd\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/noIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/noIife.js",
+    "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var v = 3;",
+    "gs.log(v, \"blaine\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/noIifeParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/noIifeParams.js",
+    "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.log(\"This will fail\", \"blaine\");",
+    "})();  // Invocation params here is what is constrained",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/patternId.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/patternId.js",
+    "  1:8  error  'patternId' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(patternId, \"2nd\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/request.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/request.js",
+    "  1:8  error  'request' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(request.queryParams, \"2nd\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"message\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/unusedVar.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/unusedVar.js",
+    "  2:5  error  'unusedVar' is assigned a value but never used. Allowed unused vars must match /^(g_scratchpad|action)$/u  no-unused-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "var unusedVar = 3;",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script/wrongIifeParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/global/wrongIifeParams.js",
+    "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.log(\"This will fail\", \"blaine\");",
+    "})(previous, previous);  // Invocation params here is what is constrained",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script_email/wrongIifeParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_email/global/wrongIifeParams.js",
+    "  3:51  error  'other' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    gs.log(\"global log\", \"src\");",
+    "})(current, template, email, email_action, event, other);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script_include/createOtherFn.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/global/createOtherFn.js",
+    "  1:10  error  'aFunction' is defined but never used. Allowed unused vars must match /^_unused/u  no-unused-vars",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function aFunction() {",
+    "    return 7;",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script_include/noGsNow.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/global/noGsNow.js",
+    "  1:8  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(gs.now() + \" is from obsoleted function\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script_include/snNoThisAtomic.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/global/snNoThisAtomic.js",
+    "  3:34  error  Prototype function should use 'this'.  Otherwise implement ClassName.functionName  @admc.com/sn/legacy-use-this",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var CodeQuality = Class.create();",
+    "CodeQuality.prototype.type = \"CodeQuality\";",
+    "CodeQuality.prototype.checkRUS = function(remoteUpdateSet) {",
+    "    gs.log(remoteUpdateSet, \"src\");",
+    "};",
+    ""
+   ]
+  },
+  "1scripts/global/sys_script_include/snNoThisInline.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/global/snNoThisInline.js",
+    "  3:17  error  Prototype function should use 'this'.  Otherwise implement ClassName.functionName  @admc.com/sn/legacy-use-this",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var CodeQuality = Class.create();",
+    "CodeQuality.prototype = {",
+    "    initialize: function() {",
+    "    },",
+    "",
+    "    type: 'CodeQuality'",
+    "};",
+    ""
+   ]
+  },
+  "1scripts/global/sys_security_acl/currentNoValidate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_security_acl/global/currentNoValidate.js",
+    "  1:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "current.update();",
+    ""
+   ]
+  },
+  "1scripts/global/sys_security_acl/let.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_security_acl/global/let.js",
+    "  1:5  error  Parsing error: Unexpected token x",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "let x = 3;",
+    "gs.log(x, \"logSrc\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_security_acl/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_security_acl/global/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"message\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_transform_script/noIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_transform_script/global/noIife.js",
+    "  1:1  error  For sys_transform_script scriptlets you must implement top-level IIFE passing at least param(s) 'source,map,log,target'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var s = \"message\";",
+    "gs.log(s, \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_ui_action.script/console.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/global/console.js",
+    "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(\"client log\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_ui_action.script/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/global/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    ""
+   ]
+  },
+  "1scripts/global/sys_web_service/noIifeParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_web_service/global/noIifeParams.js",
+    "  1:1  error  For sys_web_service scriptlets you must implement top-level IIFE passing at least param(s) 'request,response'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var nuVar = 3;",
+    "gs.log(request.http.inputParam + \" / \" + nuVar, \"src\");",
+    "response.setStatus(200);",
+    ""
+   ]
+  },
+  "1scripts/global/sys_web_service/wrongIifeParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_web_service/global/wrongIifeParams.js",
+    "  1:1  error  For sys_web_service scriptlets you must implement top-level IIFE passing at least param(s) 'request,response'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "var v = 3;",
+    "gs.log(request.http.inputParam + v, \"src\");",
+    "response.setStatus(200);",
+    "})(response, APCHandler);",
+    ""
+   ]
+  },
+  "1scripts/global/sysauto_script/badIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysauto_script/global/badIife.js",
+    "  2:1  error  Non-immediate IIFE 'fn'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function fn() { gs.log(\"I do nothing\", \"src\"); }",
+    "fn();",
+    ""
+   ]
+  },
+  "1scripts/global/sysauto_script/curWalkToSysid.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysauto_script/global/curWalkToSysid.js",
+    "  1:21  error  Don't dot-walk from current to sysid  @admc.com/sn/no-cur-walk-to-sysid",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"Sys id: \" + current.application.sys_id, \"fn\");",
+    ""
+   ]
+  },
+  "1scripts/global/sysauto_script/grNoValidate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysauto_script/global/grNoValidate.js",
+    "  3:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var gr = new GlideRecord(\"sys_script_fix\");",
+    "gr.setLimit(1);",
+    "gr.next();",
+    "gs.log(\"Got sys_script_fix \" + gr.sys_id, \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global/sysauto_script/traditionalFor.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysauto_script/global/traditionalFor.js",
+    "  3:1  error  'for (const x of array)' (for ES12) or Array.x(function) safer than legacy for int loop  @admc.com/sn/prefer-array-iterator",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var ar = [\"alpha\", \"beta\", \"gamma\"];",
+    "var i = 0;",
+    "for (i = 0; i < ar.length; i++) gs.log(\"#\" + (i+1) + \" = \" + ar[i], \"src\");",
+    ""
+   ]
+  },
+  "1scripts/global/sysauto_script/unusedExpr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysauto_script/global/unusedExpr.js",
+    "  1:1  error  Expected an assignment or function call and instead saw an expression  no-unused-expressions",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "true;",
+    ""
+   ]
+  },
+  "1scripts/global/sysevent_in_email_action/ootbBoilerplate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysevent_in_email_action/global/ootbBoilerplate.js",
+    "  3:2  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {",
+    "    logger.log(\"Input params: \" + current + \" / \" + event + \" / \" + email + \" / \" + classifier);",
+    "\t// Implement email action here",
+    "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "1scripts/global/sysevent_script_action/topUsestrict.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysevent_script_action/global/topUsestrict.js",
+    "  1:1  error  Strict mode is not permitted  strict",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "\"use strict\";",
+    "gs.log(event, \"src\");",
+    ""
+   ]
+  },
+  "1scripts/iso/catalog_script_client/interpolateStr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "catalog_script_client/iso/interpolateStr.js",
+    "  1:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(`TABLE: ${g_form.getTableName()}`);",
+    ""
+   ]
+  },
+  "1scripts/iso/catalog_ui_policy.script_true/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "catalog_ui_policy.script_true/iso/window.js",
+    "  1:14  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/document.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/document.js",
+    "  1:14  error  'document' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(document.URL);",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/es6noThis.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/es6noThis.js",
+    "  2:5  error  Expected 'this' to be used by class method 'foo'  class-methods-use-this",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "class A {  // Based on 'incorrect' example in ESLint Rules ref for class-methods-use-this",
+    "    foo() {",
+    "        console.info(\"Hello World\");",
+    "    }",
+    "}",
+    " new A();",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/gs.js",
+    "  1:14  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(gs.getUserName());",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/jQuery.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/jQuery.js",
+    "  1:15  error  'jQuery' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info( jQuery(\"body\").length);",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/onChangeNoLoading.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/onChangeNoLoading.js",
+    "  1:134  error  On-change client scripts should check isLoading and abort  @admc.com/sn/onchange-isloading-check",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "function onChange(/* eslint-disable-line no-redeclare, no-unused-vars, max-len */control, oldValue, newValue, isLoading, isTemplate) {",
+    "    console.info(\"All is well\");",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_script_client/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/iso/window.js",
+    "  1:14  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(window.name);",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_ui_action.script/actionVar.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso/actionVar.js",
+    "  1:14  error  'action' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(action.getGlideURI());",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_ui_action.script/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso/gs.js",
+    "  1:5  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "if (gs.getUserName() === null) throw new Error(\"bad\");",
+    ""
+   ]
+  },
+  "1scripts/iso/sys_ui_action.script/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso/window.js",
+    "  1:14  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "1scripts/iso_global/sys_ui_action.script/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso_global/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    ""
+   ]
+  },
+  "1scripts/iso_global/sys_ui_action.script/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso_global/window.js",
+    "  1:14  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "1scripts/iso_scoped-es5/sys_ui_action.script/globalLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso_scoped-es5/globalLog.js",
+    "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"global log\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/iso_scoped-es5/sys_ui_action.script/window.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/iso_scoped-es5/window.js",
+    "  1:14  error  'window' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(window.width);",
+    ""
+   ]
+  },
+  "1scripts/noniso/sys_script_client/clientGr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/noniso/clientGr.js",
+    "  1:12  error  Avoid use of client-side GlideRecord in favor of more efficient alternatives  @admc.com/sn/no-client-gr",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "const gr = new GlideRecord(\"sys_script_fix\");",
+    "gr.setLimit(1);",
+    "if (gr.next()) console.info(`Got sys_script_fix ${gr.sys_id}`);",
+    "gr.setValue(\"someField\", \"someVal\");",
+    "if (!gr.update()) throw new Error(\"update failed\");",
+    ""
+   ]
+  },
+  "1scripts/noniso/sys_script_client/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_client/noniso/gs.js",
+    "  1:14  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(gs.getUserName());",
+    ""
+   ]
+  },
+  "1scripts/noniso/sys_ui_action.script/actionVar.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/noniso/actionVar.js",
+    "  1:14  error  'action' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(action.getGlideURI());",
+    ""
+   ]
+  },
+  "1scripts/noniso/sys_ui_action.script/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/noniso/gs.js",
+    "  1:5  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "if (gs.getUserName() === null) throw new Error(\"bad\");",
+    ""
+   ]
+  },
+  "1scripts/noniso/sys_ui_policy.script_false/gs.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_policy.script_false/noniso/gs.js",
+    "  1:14  error  'gs' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "console.info(gs.getUserName());",
+    ""
+   ]
+  },
+  "1scripts/noniso_global/sys_ui_action.script/scopedLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/noniso_global/scopedLog.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"scoped log\");",
+    ""
+   ]
+  },
+  "1scripts/noniso_scoped-es5/sys_ui_action.script/globalLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/noniso_scoped-es5/globalLog.js",
+    "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"global log\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sp_widget.script/interpolateStr.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.script/scoped-es12/interpolateStr.js",
+    "  4:17  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.info(`Set datum for client to (${input.data})`);",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sys_script/changeConst.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/scoped-es12/changeConst.js",
+    "  5:1  error  'x' is constant  no-const-assign",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "",
+    "const dbl = v => v+v;",
+    "const x = 3;",
+    "x++;",
+    "gs.info(`double x is '${dbl(x)}'`);",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sys_script_include/grCountThenGet.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/scoped-es12/grCountThenGet.js",
+    "  2:5  error  Use GlideAggregate instead of GlideRecord for counting unless you will iterate over the instance  @admc.com/sn/no-gr-count-iterate",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "const g = new GlideRecord();",
+    "if (g.getRowCount() > 0) {",
+    "    if (!g.get(\"sysid\")) throw new Error(\"_get failed\");",
+    "    gs.info(`Next ${g.sys_id}`);",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sys_script_include/gsNow.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script_include/scoped-es12/gsNow.js",
+    "  1:22  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(`It is now ${gs.now()}`);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sys_ux_data_broker_transform/tooManyParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_data_broker_transform/scoped-es12/tooManyParams.js",
+    "  1:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_data_broker_transform needs 1 + 0  @admc.com/sn/single-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function(iput, additional) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
+    "\tgs.info(`transformTst:brokertran additional param '${additional}'`);",
+    "\treturn `${gs.getProperty(iput.propertyName)}>`;",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sys_ux_data_broker_transform/topLevelArrow.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_data_broker_transform/scoped-es12/topLevelArrow.js",
+    "  1:27  error  This type of ServiceNow script doesn't allow arrow function at top level  @admc.com/sn/no-toplvl-arrow-fn",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint-disable semi */ (iput) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
+    "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
+    "\treturn `${gs.getProperty(iput.propertyName)}>`;",
+    "}",
+    ""
+   ]
+  },
+  "1scripts/scoped-es12/sysevent_in_email_action/ootbBoilerplate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysevent_in_email_action/scoped-es12/ootbBoilerplate.js",
+    "  3:2  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {",
+    "",
+    "\t// Implement email action here",
+    "    logger.info(`Input params (${current}) (${event}) (${email}) (${classifier})`);",
+    "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sp_widget.script/globalLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sp_widget.script/scoped-es5/globalLog.js",
+    "  4:9  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "    if (input.datum) {",
+    "        data.datum = input.datum;",
+    "        gs.log(\"Set datum for client\", \"src\");",
+    "    }",
+    "})();",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_processor/scopedLogNoParam.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_processor/scoped-es5/scopedLogNoParam.js",
+    "  1:1  error  Scoped logging requires one string param (+ additional params if the first contains {INT} placeholders)  @admc.com/sn/log-scoped-varargs",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info();",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_processor/scopedTooManyParams.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_processor/scoped-es5/scopedTooManyParams.js",
+    "  1:1  error  Scoped logging requires one string param (+ additional params if the first contains {INT} placeholders)  @admc.com/sn/log-scoped-varargs",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"no placeholders\", \"two\");",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_script/brCurrentUpdate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/scoped-es5/brCurrentUpdate.js",
+    "  2:6  error  Don't call current.update in BR scriptlets  @admc.com/sn/no-br-current-update",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "if (!current.update(\"update notation\")) throw new Error(\"update failed\");",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_script/globalLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/scoped-es5/globalLog.js",
+    "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"msg\", \"2nd\");",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_script/globalSiObj.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/scoped-es5/globalSiObj.js",
+    "  1:9  error  'SNC' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(SNC.CMDBUtil.getTables0(\"sys_db_object\"));",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_script/let.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_script/scoped-es5/let.js",
+    "  2:5  error  Parsing error: Unexpected token x",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function() {",
+    "let x = 3;",
+    "x++;",
+    "gs.info(x);",
+    "})(previous, current);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_security_acl/previousNoValidate.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_security_acl/scoped-es5/previousNoValidate.js",
+    "  1:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "previous.deleteRecord();",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_ui_action.script/globalLog.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ui_action.script/scoped-es5/globalLog.js",
+    "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(\"global log\", \"src\");",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sys_ux_data_broker_transform/let.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_ux_data_broker_transform/scoped-es5/let.js",
+    "  3:6  error  Parsing error: Unexpected token x",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "    if (!iput.pattern) return {\"error\" : \"missing property pattern\"};",
+    "\tlet x = 3;",
+    "\treturn 45;",
+    "}",
+    "",
+    ")  // eslint-disable-line semi",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/sysevent_script_action/nonEventVar.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sysevent_script_action/scoped-es5/nonEventVar.js",
+    "  1:9  error  'otherVar' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(otherVar);",
+    ""
+   ]
+  },
+  "1scripts/sss_scoped-es12/sys_variable_value/noIife.js": {
+   "status": 1,
+   "report": [
+    "",
+    "sys_variable_value/sss_scoped-es12/noIife.js",
+    "  1:1  error  For sys_variable_value scriptlets you must implement top-level IIFE passing at least param(s) 'outputs,steps,params,stepResult,assertEqual'  @admc.com/sn/sn-workaround-iife",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "const aStr = \"thing\";",
+    "gs.info(aStr);",
+    ""
+   ]
+  },
+  "254scripts/global-es12/background/invalidAltScope.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "254scripts/global/invalid_table/invalidTable.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "254scripts/invalid/sys_script/invalidAltscope.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "2scripts/all/sp_widget.client_script/fnAssignment.js": {
+   "status": 2,
+   "report": [
+    "",
+    "sp_widget.client_script/all/fnAssignment.js",
+    "  1:1   error  See rule docs for ServiceNow and MCE's crazy requirements for controller def     @admc.com/sn/controller-fn",
+    "  4:15  error  '_unused' is defined but never used. Allowed unused vars must match /^_unused/u  no-unused-vars",
+    "",
+    "✖ 2 problems (2 errors, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "_unused = function($scope) {",
+    "    /* I had to put this script under bad2Scripts instead of bad1Scripts to accommodate an",
+    "     * ESLint bug where varsIgnorePatterns are sometimes not honored, including for \"_unused\". */",
+    "    /* global _unused:writable */",
+    "    const fName = \"spclient/\" + $scope.widget.id + \":\" + $scope.$id;",
+    "\tconsole.warn(\"UPDATE02\");",
+    "    console.warn(\"$scope\", $scope);",
+    "\tconsole.info(\"Executing \" + fName + \" with this\", this);",
+    "\tthis.thisVar = \"I am here\";  // To facilitate checking for this exact instance",
+    "\tconsole.info(fName + \" inputs\", this.inputs);",
+    "\tconsole.info(fName + \" data\", this.data);",
+    "\tconsole.info(fName + \" options\", this.options);",
+    "\t$scope.pneu = \"new string\";",
+    "\tconsole.info(\"this\", this);",
+    "};",
+    ""
+   ]
+  },
+  "2scripts/all/sys_ux_client_script/tradWSemi.js": {
+   "status": 2,
+   "report": [
+    "",
+    "sys_ux_client_script/all/tradWSemi.js",
+    "  2:1  error  Contains at top level 1 functions + 2 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
+    "  4:2  error  Unnecessary semicolon                                                                 no-extra-semi",
+    "",
+    "✖ 2 problems (2 errors, 0 warnings)",
+    "  1 error and 0 warnings potentially fixable with the `--fix` option.",
+    "",
+    ""
+   ],
+   "submitted": [
+    "/* eslint no-unused-vars: [\"error\", { \"varsIgnorePattern\": \"fx\" }] */",
+    "function fx({a, b}) {",
+    "    console.info(`Something about ${a} and ${b}`);",
+    "};",
+    "/* Tail comment */",
+    ""
+   ]
+  },
+  "2scripts/sss_global/sys_variable_value/ootbBoilerplate.js": {
+   "status": 2,
+   "report": [
+    "",
+    "sys_variable_value/sss_global/ootbBoilerplate.js",
+    "   1:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "  90:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
+    "",
+    "✖ 2 problems (2 errors, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "// You can use this step to execute a variety of server-side javascript tests including",
+    "// jasmine tests and custom assertions",
+    "//",
+    "//",
+    "// Pass or fail a step: Override the step outcome to pass or fail. This is ignored ",
+    "//                      by jasmine tests",
+    "//",
+    "//  - Return true from the main function body to pass the step",
+    "//  - Return false from the main function body to fail the step",
+    "//",
+    "//",
+    "// outputs:       Pre-defined Step config Output variables to set on this step during ",
+    "//                execution that are available to later steps",
+    "//",
+    "// steps(SYS_ID): A function to retrieve Output variable data from a step that executed",
+    "//                earlier in the test. The desired step's sys_id is required",
+    "//",
+    "// params:        The current test run data set's parameter data including both ",
+    "//                exclusive and shared parameters",
+    "//",
+    "//  Example:",
+    "//",
+    "//      // Test step 1 - add data",
+    "//      var gr = new GlideRecord('sc_task');",
+    "//      // If parameterized testing is enabled, parameters are stored in the params object",
+    "//      gr.setValue('short_description', params.u_my_short_description)",
+    "//      gr.setValue('caller', params.u_my_user.manager)",
+    "//      // this sample step's Step config has Output variables named table and record_id",
+    "//      outputs.table = 'sc_task';",
+    "//      outputs.record_id = gr.insert();",
+    "//",
+    "//      // Test step 2 - access added data and validate",
+    "//      // check that the record exists (or that business logic changed it)",
+    "//      var gr = new GlideRecord(\"sc_task\");",
+    "//      gr.get(steps(PREVIOUS_STEP_SYS_ID).record_id);",
+    "//      assertEqual({name: \"task gr exists\", shouldbe: true, value: gr.isValidRecord()});",
+    "//",
+    "//",
+    "// stepResult.setOutputMessage: Log a message to step results after step executes.",
+    "//                              Can only be called once or will overwrite previous ",
+    "//                              message",
+    "//",
+    "//  Example:",
+    "//",
+    "//      var gr = new GlideRecord('sc_task');",
+    "//      gr.setValue('short_description', 'verify task can be inserted');",
+    "//      var grSysId = gr.insert();",
+    "//      var justCreatedGR = new GlideRecord('sc_task');",
+    "//      if (justCreatedGR.get(grSysId)) {",
+    "//            stepResult.setOutputMessage(\"Successfully inserted task record\");",
+    "//            return true; // pass the step",
+    "//      } else { ",
+    "//            stepResult.setOutputMessage(\"Failed to insert task record\");",
+    "//            return false; // fail the step",
+    "//      }",
+    "//",
+    "//",
+    "// Note: describe is only supported in Global scope.",
+    "// Use 'describe' to create a suite of test scripts and 'it' to define test expectations",
+    "//",
+    "//  Example jasmine test:",
+    "//",
+    "//      describe('my suite of script tests', function() {",
+    "//            it('should meet expectations', function() {",
+    "//                  expect(true).not.toBe(false);",
+    "//            });",
+    "//      });",
+    "//      // make sure to uncomment jasmine.getEnv().execute(); outside the function body",
+    "//",
+    "//",
+    "// assertEqual: A function used to compare that assertion.shouldbe == assertion.value;",
+    "//              in case of failure it throws an Error and logs that the assertion by",
+    "//              name has failed",
+    "//",
+    "//  Example:",
+    "//",
+    "//      var testAssertion = {",
+    "//            name: \"my test assertion\",",
+    "//            shouldbe: \"expected value\"",
+    "//            value: \"actual value\",",
+    "//      };",
+    "//      assertEqual(testAssertion); // throws Error, logs message to test step output",
+    "//",
+    "(function(outputs, steps, params, stepResult, assertEqual) {",
+    "    // add test script here",
+    "    gs.log(\"Input params: \" + outputs + \" / \" + steps + \" / \" + params + \" / \" + stepResult",
+    "      + \" / \" + assertEqual, \"src\");",
+    "",
+    "})(outputs, steps, params, stepResult, assertEqual);",
+    "// uncomment the next line to execute this script as a jasmine test",
+    "//jasmine.getEnv().execute();",
+    ""
+   ]
+  }
+ }
+}

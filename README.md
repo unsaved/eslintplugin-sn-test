@@ -18,6 +18,15 @@ External tests for ESLint plugin @admc.com/eslint-plugin-sn
     npm test
 ```
 
+## Compare reports to the baseline
+The tests check only exit values.  To also reveal changed messages, line numbers or preprocessing:
+```
+    npm run baseline
+```
+This compares the installed eslint-plugin-sn to `reportBaseline.json`, and exits with 1 if anything
+differs.  After reviewing intended differences, or adding samples, save new results with
+`npm run baseline:update`.
+
 ## Development
 To develop tests for eslint-plugin-sn changes that aren't yet published, you can use the npm
 link (non-global) link feature, but this has side-effects since the intermediate links is set up

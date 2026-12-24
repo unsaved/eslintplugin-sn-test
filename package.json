@@ -7,6 +7,8 @@
     "test1": "DEBUG=true mocha",
     "snLint": "snLint -d",
     "setup": "snLint -g . && populateTest.bash -v",
+    "baseline": "node reportBaseline.js",
+    "baseline:update": "node reportBaseline.js -u",
     "lint": "eslint ."
   },
   "repository": {
