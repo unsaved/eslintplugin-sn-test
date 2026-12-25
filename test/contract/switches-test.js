@@ -66,6 +66,12 @@ defineCases("HTML", [
         args: ["-H", "sys_script/a.js", "sys_script/b.js"],
         expect: { status: 255, stdout: "" },
     }, {
+        title: "R19 -L '(-f,html)' with a directory of two files",
+        bug: true,
+        files: { "sys_script/a.js": BAD, "sys_script/b.js": BAD },
+        args: ["-L", "(-f,html)", "sys_script"],
+        expect: { status: 255, stdout: "", stderr: /HTML/ },
+    }, {
         title: "-H conflicts with -I",
         files: good,
         args: ["-H", "-I", "sys_script/a.js"],

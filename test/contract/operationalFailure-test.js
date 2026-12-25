@@ -96,6 +96,23 @@ defineCases("Input failures", [
         args: ["-c", "-I", "sys_script/none.js"],
         expect: { status: 254, stdout: "", stderr: /sys_script\/none\.js/ },
     }, {
+        title: "R10 directory with nothing to lint",
+        bug: true,
+        files: { "sys_script/notes.txt": "" },
+        args: ["sys_script"],
+        expect: { status: 254, stdout: "", stderr: /sys_script/ },
+    }, {
+        title: "R10 directory with nothing to lint with -c -I",
+        bug: true,
+        files: { "sys_script/notes.txt": "" },
+        args: ["-c", "-I", "sys_script"],
+        expect: { status: 254, stdout: "", stderr: /sys_script/ },
+    }, {
+        title: "R10 an empty directory along with a file",
+        files: { "sys_script/a.js": 'gs.print("x");\n', "empty/notes.txt": "" },
+        args: ["empty", "sys_script"],
+        expect: { status: 0, stdout: "" },
+    }, {
         title: "R10 file disappears before it is read",
         files: { "sys_script/vanish.js": 'gs.print("x");\n' },
         env: { NODE_OPTIONS: inject("vanishingFile.js") },
