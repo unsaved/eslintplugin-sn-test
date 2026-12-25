@@ -26,7 +26,8 @@ const plainRule = ruleId => ruleId.replace("@admc.com/sn/", "");
 const formatFinding = (position, message, ruleId) =>
     `${message.includes(APPROXIMATE_NOTE) ? "~" : ""}${position} ${plainRule(ruleId) || "none"}`;
 const decodeHtml = html => html.replace(/&lt;/g, "<").replace(/&gt;/g, ">").
-  replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+  replace(/&quot;/g, '"').
+  replace(/&#(\d+);/g, (_dummy, code) => String.fromCharCode(code)).replace(/&amp;/g, "&");
 
 /**
  * @returns Array of { name, findings }, one for each file reported
@@ -531,6 +532,21 @@ describe("Reports of several files", () => {
             assert.match(stdout, /^3: +var a = "x"; bogus1\(a\);$/m);
             assert.match(stdout, /^4: +bogus2\(\);$/m);
             assert.match(stdout, /^6: +bogus3\(\);$/m);
+        }));
+
+    it(`C14 generated code listing in HTML shows special characters ${BUG_TAG}`, () =>
+        withWorkspace({ [PATTERN]: PATTERN_SOURCE.replace("bogus3()", "bogus3('</pre><b>&lt;')") },
+          async workspace => {
+              const { stdout } = await workspace.snLint(["-H", PATTERN]);
+              assert.ok(isOneHtmlDoc(stdout));
+              assert.match(stdout, /^6: +bogus3\('&lt;\/pre&gt;&lt;b&gt;&amp;lt;'\);$/m);
+          }));
+
+    it(`does not advertise the --fix switch, which snLint does not have ${BUG_TAG}`, () =>
+        withWorkspace({ [SI]: "class Testing { static a() { return 1 } }\n" }, async workspace => {
+            const { stdout } = await workspace.snLint([...SI_MODERN, SI]);
+            assert.match(stdout, /1:38 +warning +Missing semicolon +semi/);
+            assert.ok(!stdout.includes("--fix"), stdout);
         }));
 
     it("C10 debug output still gives the path that selects the configuration", () =>

@@ -1823,7 +1823,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/gs.js",
+    "1scripts/all/sp_widget.client_script/gs.js",
     "  8:2  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1851,7 +1851,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/namedFn.js",
+    "1scripts/all/sp_widget.client_script/namedFn.js",
     "  1:1  error  See rule docs for ServiceNow and MCE's crazy requirements for controller def  @admc.com/sn/controller-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1878,7 +1878,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/ootbBoilerplate.js",
+    "1scripts/all/sp_widget.client_script/ootbBoilerplate.js",
     "  2:5  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1897,7 +1897,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/setTimeout.js",
+    "1scripts/all/sp_widget.client_script/setTimeout.js",
     "  2:24  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1916,7 +1916,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/spaceBeforeFn.js",
+    "1scripts/all/sp_widget.client_script/spaceBeforeFn.js",
     "  1:2  error  See rule docs for ServiceNow and MCE's crazy requirements for controller def  @admc.com/sn/controller-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1944,7 +1944,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/statementBeforeFn.js",
+    "1scripts/all/sp_widget.client_script/statementBeforeFn.js",
     "  2:9  error  Parsing error: Unexpected token (",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1972,7 +1972,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/window.js",
+    "1scripts/all/sp_widget.client_script/window.js",
     "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -1991,7 +1991,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.client_script/all/windowDotTimeout.js",
+    "1scripts/all/sp_widget.client_script/windowDotTimeout.js",
     "  2:28  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2010,7 +2010,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.link/all/backticks.js",
+    "1scripts/all/sp_widget.link/backticks.js",
     "  3:15  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2029,7 +2029,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.link/all/location.js",
+    "1scripts/all/sp_widget.link/location.js",
     "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2047,7 +2047,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.link/all/window.js",
+    "1scripts/all/sp_widget.link/window.js",
     "  2:22  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2065,7 +2065,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.link/all/windowDotLocation.js",
+    "1scripts/all/sp_widget.link/windowDotLocation.js",
     "  2:26  error  Use angular injection variables rather than W3C DOM variables  @admc.com/sn/use-ang-inj-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2083,7 +2083,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_validator/all/interpolateStr.js",
+    "1scripts/all/sys_script_validator/interpolateStr.js",
     "  3:18  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2102,7 +2102,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.client_script_v2/all/good.js",
+    "1scripts/all/sys_ui_action.client_script_v2/good.js",
     "  3:12  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2121,7 +2121,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_context_menu/all/backticks.js",
+    "1scripts/all/sys_ui_context_menu/backticks.js",
     "  2:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2138,7 +2138,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_script/all/backtickRef.js",
+    "1scripts/all/sys_ui_script/backtickRef.js",
     "  1:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2154,7 +2154,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_script/all/unusedParams.js",
+    "1scripts/all/sys_ui_script/unusedParams.js",
     "  1:11  error  'unused' is defined but never used. Allowed unused args must match /^_?dummy/u  no-unused-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2172,7 +2172,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_client_script/all/arrowFnWSemi.js",
+    "1scripts/all/sys_ux_client_script/arrowFnWSemi.js",
     "  2:1  error  Contains at top level 1 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2192,7 +2192,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_client_script/all/extraParam.js",
+    "1scripts/all/sys_ux_client_script/extraParam.js",
     "  2:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2212,7 +2212,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_client_script/all/spuriousRootExpr.js",
+    "1scripts/all/sys_ux_client_script/spuriousRootExpr.js",
     "  2:1  error  Contains at top level 1 functions + 1 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2232,7 +2232,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_data_broker_scriptlet/all/tooManyParams.js",
+    "1scripts/all/sys_ux_data_broker_scriptlet/tooManyParams.js",
     "  1:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_data_broker_scriptlet needs 1 + 0  @admc.com/sn/single-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2253,7 +2253,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/global-es12/consoleLog.js",
+    "1scripts/global-es12/sys_ui_action.script/consoleLog.js",
     "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2269,7 +2269,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/global-es12/scopedLog.js",
+    "1scripts/global-es12/sys_ui_action.script/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2285,7 +2285,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/global-es12/var.js",
+    "1scripts/global-es12/sys_ui_action.script/var.js",
     "  1:1  error  Unexpected var, use let or const instead  no-var",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2317,7 +2317,7 @@
    "status": 1,
    "report": [
     "",
-    "sc_cat_item_producer/global/otherVar.js",
+    "1scripts/global/sc_cat_item_producer/otherVar.js",
     "  1:8  error  'otherVar' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2333,7 +2333,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.script/global/noIife.js",
+    "1scripts/global/sp_widget.script/noIife.js",
     "  1:1  error  For sp_widget.script scriptlets you must implement top-level IIFE passing at least param(s) ''  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2352,7 +2352,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.script/global/otherGlobal.js",
+    "1scripts/global/sp_widget.script/otherGlobal.js",
     "  2:9  error  'uther' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2373,7 +2373,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_atf_step_config.description_generator/global/es12.js",
+    "1scripts/global/sys_atf_step_config.description_generator/es12.js",
     "  2:9  error  Parsing error: Unexpected token v",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2392,7 +2392,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_atf_step_config.description_generator/global/nonimmedIife.js",
+    "1scripts/global/sys_atf_step_config.description_generator/nonimmedIife.js",
     "  6:2  error  Non-immediate IIFE 'generateDescription'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2413,7 +2413,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_atf_step_config.description_generator/global/ootbBoilerplate.js",
+    "1scripts/global/sys_atf_step_config.description_generator/ootbBoilerplate.js",
     "  7:2  error  Non-immediate IIFE 'generateDescription'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2435,7 +2435,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_atf_step_config.step_execution_generator/global/ootbBoilerplate.js",
+    "1scripts/global/sys_atf_step_config.step_execution_generator/ootbBoilerplate.js",
     "  1:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2505,7 +2505,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_processor/global/initEmptyString.js",
+    "1scripts/global/sys_processor/initEmptyString.js",
     "  2:13  error  Don't use empty string to indicate 'unset'.  That's what undefined is for  @admc.com/sn/no-init-emptystring",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2525,7 +2525,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/brCurrentUpdate.js",
+    "1scripts/global/sys_script/brCurrentUpdate.js",
     "  2:6  error  Don't call current.update in BR scriptlets  @admc.com/sn/no-br-current-update",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2543,7 +2543,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/es6console.js",
+    "1scripts/global/sys_script/es6console.js",
     "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2559,7 +2559,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/fnUsestrict.js",
+    "1scripts/global/sys_script/fnUsestrict.js",
     "  2:1  error  Strict mode is not permitted  strict",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2578,7 +2578,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/initToUndefined.js",
+    "1scripts/global/sys_script/initToUndefined.js",
     "  2:5  error  It's not necessary to initialize 'unusedVar' to undefined  no-undef-init",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2597,7 +2597,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/noIife.js",
+    "1scripts/global/sys_script/noIife.js",
     "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2614,7 +2614,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/noIifeParams.js",
+    "1scripts/global/sys_script/noIifeParams.js",
     "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2632,7 +2632,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/patternId.js",
+    "1scripts/global/sys_script/patternId.js",
     "  1:8  error  'patternId' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2648,7 +2648,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/request.js",
+    "1scripts/global/sys_script/request.js",
     "  1:8  error  'request' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2664,7 +2664,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/scopedLog.js",
+    "1scripts/global/sys_script/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2680,7 +2680,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/unusedVar.js",
+    "1scripts/global/sys_script/unusedVar.js",
     "  2:5  error  'unusedVar' is assigned a value but never used. Allowed unused vars must match /^(g_scratchpad|action)$/u  no-unused-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2698,7 +2698,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/global/wrongIifeParams.js",
+    "1scripts/global/sys_script/wrongIifeParams.js",
     "  1:1  error  For sys_script scriptlets you must implement top-level IIFE passing at least param(s) 'current,previous'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2716,7 +2716,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_email/global/wrongIifeParams.js",
+    "1scripts/global/sys_script_email/wrongIifeParams.js",
     "  3:51  error  'other' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2734,7 +2734,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/global/createOtherFn.js",
+    "1scripts/global/sys_script_include/createOtherFn.js",
     "  1:10  error  'aFunction' is defined but never used. Allowed unused vars must match /^_unused/u  no-unused-vars",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2752,7 +2752,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/global/noGsNow.js",
+    "1scripts/global/sys_script_include/noGsNow.js",
     "  1:8  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2768,7 +2768,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/global/snNoThisAtomic.js",
+    "1scripts/global/sys_script_include/snNoThisAtomic.js",
     "  3:34  error  Prototype function should use 'this'.  Otherwise implement ClassName.functionName  @admc.com/sn/legacy-use-this",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2788,7 +2788,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/global/snNoThisInline.js",
+    "1scripts/global/sys_script_include/snNoThisInline.js",
     "  3:17  error  Prototype function should use 'this'.  Otherwise implement ClassName.functionName  @admc.com/sn/legacy-use-this",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2810,7 +2810,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_security_acl/global/currentNoValidate.js",
+    "1scripts/global/sys_security_acl/currentNoValidate.js",
     "  1:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2826,7 +2826,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_security_acl/global/let.js",
+    "1scripts/global/sys_security_acl/let.js",
     "  1:5  error  Parsing error: Unexpected token x",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2843,7 +2843,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_security_acl/global/scopedLog.js",
+    "1scripts/global/sys_security_acl/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2859,7 +2859,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_transform_script/global/noIife.js",
+    "1scripts/global/sys_transform_script/noIife.js",
     "  1:1  error  For sys_transform_script scriptlets you must implement top-level IIFE passing at least param(s) 'source,map,log,target'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2876,7 +2876,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/global/console.js",
+    "1scripts/global/sys_ui_action.script/console.js",
     "  1:1  error  console.log/info/warn/error are intended for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-console",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2892,7 +2892,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/global/scopedLog.js",
+    "1scripts/global/sys_ui_action.script/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2908,7 +2908,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_web_service/global/noIifeParams.js",
+    "1scripts/global/sys_web_service/noIifeParams.js",
     "  1:1  error  For sys_web_service scriptlets you must implement top-level IIFE passing at least param(s) 'request,response'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2926,7 +2926,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_web_service/global/wrongIifeParams.js",
+    "1scripts/global/sys_web_service/wrongIifeParams.js",
     "  1:1  error  For sys_web_service scriptlets you must implement top-level IIFE passing at least param(s) 'request,response'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2946,7 +2946,7 @@
    "status": 1,
    "report": [
     "",
-    "sysauto_script/global/badIife.js",
+    "1scripts/global/sysauto_script/badIife.js",
     "  2:1  error  Non-immediate IIFE 'fn'.  code like: (function(x,y){...}).(a,b);  @admc.com/sn/immediate-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2963,7 +2963,7 @@
    "status": 1,
    "report": [
     "",
-    "sysauto_script/global/curWalkToSysid.js",
+    "1scripts/global/sysauto_script/curWalkToSysid.js",
     "  1:21  error  Don't dot-walk from current to sysid  @admc.com/sn/no-cur-walk-to-sysid",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2979,7 +2979,7 @@
    "status": 1,
    "report": [
     "",
-    "sysauto_script/global/grNoValidate.js",
+    "1scripts/global/sysauto_script/grNoValidate.js",
     "  3:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -2998,7 +2998,7 @@
    "status": 1,
    "report": [
     "",
-    "sysauto_script/global/traditionalFor.js",
+    "1scripts/global/sysauto_script/traditionalFor.js",
     "  3:1  error  'for (const x of array)' (for ES12) or Array.x(function) safer than legacy for int loop  @admc.com/sn/prefer-array-iterator",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3016,7 +3016,7 @@
    "status": 1,
    "report": [
     "",
-    "sysauto_script/global/unusedExpr.js",
+    "1scripts/global/sysauto_script/unusedExpr.js",
     "  1:1  error  Expected an assignment or function call and instead saw an expression  no-unused-expressions",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3032,7 +3032,7 @@
    "status": 1,
    "report": [
     "",
-    "sysevent_in_email_action/global/ootbBoilerplate.js",
+    "1scripts/global/sysevent_in_email_action/ootbBoilerplate.js",
     "  3:2  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3051,7 +3051,7 @@
    "status": 1,
    "report": [
     "",
-    "sysevent_script_action/global/topUsestrict.js",
+    "1scripts/global/sysevent_script_action/topUsestrict.js",
     "  1:1  error  Strict mode is not permitted  strict",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3068,7 +3068,7 @@
    "status": 1,
    "report": [
     "",
-    "catalog_script_client/iso/interpolateStr.js",
+    "1scripts/iso/catalog_script_client/interpolateStr.js",
     "  1:14  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3084,7 +3084,7 @@
    "status": 1,
    "report": [
     "",
-    "catalog_ui_policy.script_true/iso/window.js",
+    "1scripts/iso/catalog_ui_policy.script_true/window.js",
     "  1:14  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3100,7 +3100,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/document.js",
+    "1scripts/iso/sys_script_client/document.js",
     "  1:14  error  'document' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3116,7 +3116,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/es6noThis.js",
+    "1scripts/iso/sys_script_client/es6noThis.js",
     "  2:5  error  Expected 'this' to be used by class method 'foo'  class-methods-use-this",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3137,7 +3137,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/gs.js",
+    "1scripts/iso/sys_script_client/gs.js",
     "  1:14  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3153,7 +3153,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/jQuery.js",
+    "1scripts/iso/sys_script_client/jQuery.js",
     "  1:15  error  'jQuery' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3169,8 +3169,8 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/onChangeNoLoading.js",
-    "  1:134  error  On-change client scripts should check isLoading and abort  @admc.com/sn/onchange-isloading-check",
+    "1scripts/iso/sys_script_client/onChangeNoLoading.js",
+    "  1:71  error  On-change client scripts should check isLoading and abort  @admc.com/sn/onchange-isloading-check",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
     "",
@@ -3187,7 +3187,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/iso/window.js",
+    "1scripts/iso/sys_script_client/window.js",
     "  1:14  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3203,7 +3203,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso/actionVar.js",
+    "1scripts/iso/sys_ui_action.script/actionVar.js",
     "  1:14  error  'action' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3219,7 +3219,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso/gs.js",
+    "1scripts/iso/sys_ui_action.script/gs.js",
     "  1:5  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3235,7 +3235,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso/window.js",
+    "1scripts/iso/sys_ui_action.script/window.js",
     "  1:14  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3251,7 +3251,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso_global/scopedLog.js",
+    "1scripts/iso_global/sys_ui_action.script/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3267,7 +3267,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso_global/window.js",
+    "1scripts/iso_global/sys_ui_action.script/window.js",
     "  1:14  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3283,7 +3283,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso_scoped-es5/globalLog.js",
+    "1scripts/iso_scoped-es5/sys_ui_action.script/globalLog.js",
     "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3299,7 +3299,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/iso_scoped-es5/window.js",
+    "1scripts/iso_scoped-es5/sys_ui_action.script/window.js",
     "  1:14  error  'window' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3315,7 +3315,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/noniso/clientGr.js",
+    "1scripts/noniso/sys_script_client/clientGr.js",
     "  1:12  error  Avoid use of client-side GlideRecord in favor of more efficient alternatives  @admc.com/sn/no-client-gr",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3335,7 +3335,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_client/noniso/gs.js",
+    "1scripts/noniso/sys_script_client/gs.js",
     "  1:14  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3351,7 +3351,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/noniso/actionVar.js",
+    "1scripts/noniso/sys_ui_action.script/actionVar.js",
     "  1:14  error  'action' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3367,7 +3367,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/noniso/gs.js",
+    "1scripts/noniso/sys_ui_action.script/gs.js",
     "  1:5  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3383,7 +3383,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_policy.script_false/noniso/gs.js",
+    "1scripts/noniso/sys_ui_policy.script_false/gs.js",
     "  1:14  error  'gs' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3399,7 +3399,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/noniso_global/scopedLog.js",
+    "1scripts/noniso_global/sys_ui_action.script/scopedLog.js",
     "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3415,7 +3415,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/noniso_scoped-es5/globalLog.js",
+    "1scripts/noniso_scoped-es5/sys_ui_action.script/globalLog.js",
     "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3431,7 +3431,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.script/scoped-es12/interpolateStr.js",
+    "1scripts/scoped-es12/sp_widget.script/interpolateStr.js",
     "  4:17  error  ES12 backtick ${...} templating will not work with this script type  @admc.com/sn/no-backtick-curlyref",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3452,7 +3452,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/scoped-es12/changeConst.js",
+    "1scripts/scoped-es12/sys_script/changeConst.js",
     "  5:1  error  'x' is constant  no-const-assign",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3474,7 +3474,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/scoped-es12/grCountThenGet.js",
+    "1scripts/scoped-es12/sys_script_include/grCountThenGet.js",
     "  2:5  error  Use GlideAggregate instead of GlideRecord for counting unless you will iterate over the instance  @admc.com/sn/no-gr-count-iterate",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3494,7 +3494,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script_include/scoped-es12/gsNow.js",
+    "1scripts/scoped-es12/sys_script_include/gsNow.js",
     "  1:22  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3510,7 +3510,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_data_broker_transform/scoped-es12/tooManyParams.js",
+    "1scripts/scoped-es12/sys_ux_data_broker_transform/tooManyParams.js",
     "  1:1  error  Contains at top level 0 functions + 1 other exprs.  sys_ux_data_broker_transform needs 1 + 0  @admc.com/sn/single-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3533,8 +3533,8 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_data_broker_transform/scoped-es12/topLevelArrow.js",
-    "  1:27  error  This type of ServiceNow script doesn't allow arrow function at top level  @admc.com/sn/no-toplvl-arrow-fn",
+    "1scripts/scoped-es12/sys_ux_data_broker_transform/topLevelArrow.js",
+    "  1:1  error  This type of ServiceNow script doesn't allow arrow function at top level  @admc.com/sn/no-toplvl-arrow-fn",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
     "",
@@ -3553,7 +3553,7 @@
    "status": 1,
    "report": [
     "",
-    "sysevent_in_email_action/scoped-es12/ootbBoilerplate.js",
+    "1scripts/scoped-es12/sysevent_in_email_action/ootbBoilerplate.js",
     "  3:2  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3573,7 +3573,7 @@
    "status": 1,
    "report": [
     "",
-    "sp_widget.script/scoped-es5/globalLog.js",
+    "1scripts/scoped-es5/sp_widget.script/globalLog.js",
     "  4:9  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3594,7 +3594,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_processor/scoped-es5/scopedLogNoParam.js",
+    "1scripts/scoped-es5/sys_processor/scopedLogNoParam.js",
     "  1:1  error  Scoped logging requires one string param (+ additional params if the first contains {INT} placeholders)  @admc.com/sn/log-scoped-varargs",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3610,7 +3610,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_processor/scoped-es5/scopedTooManyParams.js",
+    "1scripts/scoped-es5/sys_processor/scopedTooManyParams.js",
     "  1:1  error  Scoped logging requires one string param (+ additional params if the first contains {INT} placeholders)  @admc.com/sn/log-scoped-varargs",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3626,7 +3626,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/scoped-es5/brCurrentUpdate.js",
+    "1scripts/scoped-es5/sys_script/brCurrentUpdate.js",
     "  2:6  error  Don't call current.update in BR scriptlets  @admc.com/sn/no-br-current-update",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3644,7 +3644,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/scoped-es5/globalLog.js",
+    "1scripts/scoped-es5/sys_script/globalLog.js",
     "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3660,7 +3660,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/scoped-es5/globalSiObj.js",
+    "1scripts/scoped-es5/sys_script/globalSiObj.js",
     "  1:9  error  'SNC' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3676,7 +3676,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_script/scoped-es5/let.js",
+    "1scripts/scoped-es5/sys_script/let.js",
     "  2:5  error  Parsing error: Unexpected token x",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3696,7 +3696,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_security_acl/scoped-es5/previousNoValidate.js",
+    "1scripts/scoped-es5/sys_security_acl/previousNoValidate.js",
     "  1:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3712,7 +3712,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ui_action.script/scoped-es5/globalLog.js",
+    "1scripts/scoped-es5/sys_ui_action.script/globalLog.js",
     "  1:1  error  In a scoped script use gs.debug/info/warn/error to log rather than gs.log* or gs.print  @admc.com/sn/no-log-global",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3728,7 +3728,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_ux_data_broker_transform/scoped-es5/let.js",
+    "1scripts/scoped-es5/sys_ux_data_broker_transform/let.js",
     "  3:6  error  Parsing error: Unexpected token x",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3750,7 +3750,7 @@
    "status": 1,
    "report": [
     "",
-    "sysevent_script_action/scoped-es5/nonEventVar.js",
+    "1scripts/scoped-es5/sysevent_script_action/nonEventVar.js",
     "  1:9  error  'otherVar' is not defined  no-undef",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3766,7 +3766,7 @@
    "status": 1,
    "report": [
     "",
-    "sys_variable_value/sss_scoped-es12/noIife.js",
+    "1scripts/sss_scoped-es12/sys_variable_value/noIife.js",
     "  1:1  error  For sys_variable_value scriptlets you must implement top-level IIFE passing at least param(s) 'outputs,steps,params,stepResult,assertEqual'  @admc.com/sn/sn-workaround-iife",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
@@ -3804,7 +3804,7 @@
    "status": 2,
    "report": [
     "",
-    "sp_widget.client_script/all/fnAssignment.js",
+    "2scripts/all/sp_widget.client_script/fnAssignment.js",
     "  1:1   error  See rule docs for ServiceNow and MCE's crazy requirements for controller def     @admc.com/sn/controller-fn",
     "  4:15  error  '_unused' is defined but never used. Allowed unused vars must match /^_unused/u  no-unused-vars",
     "",
@@ -3835,12 +3835,11 @@
    "status": 2,
    "report": [
     "",
-    "sys_ux_client_script/all/tradWSemi.js",
+    "2scripts/all/sys_ux_client_script/tradWSemi.js",
     "  2:1  error  Contains at top level 1 functions + 2 other exprs.  sys_ux_client_script needs 1 + 0  @admc.com/sn/single-fn",
     "  4:2  error  Unnecessary semicolon                                                                 no-extra-semi",
     "",
     "✖ 2 problems (2 errors, 0 warnings)",
-    "  1 error and 0 warnings potentially fixable with the `--fix` option.",
     "",
     ""
    ],
@@ -3857,7 +3856,7 @@
    "status": 2,
    "report": [
     "",
-    "sys_variable_value/sss_global/ootbBoilerplate.js",
+    "2scripts/sss_global/sys_variable_value/ootbBoilerplate.js",
     "   1:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "  90:1  error  Remove boilerplate comments.  Don't promote garbage in your scripts  @admc.com/sn/no-boilerplate",
     "",
