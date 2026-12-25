@@ -74,7 +74,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ (scope) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ (scope) => {",
     "    const fName = \"splink/\" + scope.widget.id + \":\" + scope.$id;",
     "\tconsole.warn(\"UPDATE02\");",
     "    console.warn(\"scope\", scope);",
@@ -91,7 +91,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "    const $document = $injector.get(\"$document\");",
     "    const $interval = $injector.get(\"$interval\");",
     "    const $location = $injector.get(\"$location\");",
@@ -203,8 +203,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // Header comment",
-    "({a, b}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "// Header comment",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({a, b}) => {",
     "    console.info(`Something about ${a} and ${b}`);",
     "}",
     "/* Tail comment */",
@@ -218,7 +218,7 @@
    ],
    "submitted": [
     "// a comment",
-    "({a, b}) => console.info(`About ${a}`) || console.info(`About ${b}`)  // eslint-disable-line no-unused-expressions, max-len, semi",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({a, b}) => console.info(`About ${a}`) || console.info(`About ${b}`)",
     "/* multi",
     " * line */",
     ""
@@ -230,12 +230,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // comment",
-    "({a, b}) =>  // eslint-disable-line no-unused-expressions, max-len",
-    "    console.info(`About ${a}`) ||",
-    "    console.info(`About ${b}`)",
-    "/* multi line*/",
-    ""
+    "// comment",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({a, b}) ="
    ]
   },
   "0scripts/all/sys_ux_client_script/arrowFnEmptyParam1L.js": {
@@ -245,7 +241,7 @@
    ],
    "submitted": [
     "// eslint-disable-next-line no-empty-pattern",
-    "({}) => { console.info(\"No params\"); }  // eslint-disable-line no-unused-expressions, max-len, semi",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({}) => { console.info(\"No params\"); }",
     "",
     "/* post comment */",
     ""
@@ -257,8 +253,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // eslint-disable-next-line no-empty-pattern",
-    "({}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "// eslint-disable-next-line no-empty-pattern",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({}) => {",
     "    console.info(\"No params\");",
     "}",
     "",
@@ -273,7 +269,7 @@
     ""
    ],
    "submitted": [
-    "() => { console.info(\"No params\"); }  // eslint-disable-line no-unused-expressions, max-len, semi",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => { console.info(\"No params\"); }",
     ""
    ]
   },
@@ -283,10 +279,10 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ /* pre",
+    "/* pre",
     " * comment",
     " */",
-    "() => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "    console.info(\"No params\");",
     "}",
     "/* post",
@@ -301,8 +297,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // Header comment",
-    "a => {  // eslint-disable-line no-unused-expressions, max-len",
+    "// Header comment",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ a => {",
     "    console.info(`Something about ${a}`);",
     "}",
     "/* Tail comment */",
@@ -315,8 +311,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // Header comment",
-    "() => {  // eslint-disable-line no-unused-expressions, max-len",
+    "// Header comment",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "    console.info(`Something`);",
     "}",
     "/* Tail comment */",
@@ -330,9 +326,9 @@
    ],
    "submitted": [
     "// Header comment",
-    "(function({a, b}) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function({a, b}) {",
     "    console.info(`Something about ${a} and ${b}`);",
-    "})  // eslint-disable-line semi, max-len",
+    "}) /* eslint-disable-line semi, max-len */",
     "/* Tail comment */",
     ""
    ]
@@ -344,7 +340,7 @@
    ],
    "submitted": [
     "// Header comment",
-    "(function({a, b}) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function({a, b}) {",
     "    console.info(`Something about ${a} and ${b}`);",
     "}",
     "/* Tail comment */",
@@ -373,7 +369,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ ({a, b}, c, d) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({a, b}, c, d) => {",
     "    console.info(`Something about ${a} and ${b} and ${c} and ${d}`);",
     "}",
     "/* Tail comment */",
@@ -400,7 +396,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\tconsole.info(`getCappedProp:brokerscr input (${iput.propertyName})`);",
     "\treturn (iput.propertyName + iput.propertyName).toUpperCase();",
@@ -416,7 +412,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\treturn (iput.propertyName + iput.propertyName).toUpperCase();",
     "}",
@@ -1433,7 +1429,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
     "\treturn `${gs.getProperty(iput.propertyName)}>`;",
@@ -1449,7 +1445,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.propertyNames) return {\"error\" : \"missing property names\"};",
     "    iput.propertyNames.forEach(p => { gs.info(`Next prop (${p})`); });",
     "    return null;",
@@ -1660,7 +1656,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.pattern) return {\"error\" : \"missing property pattern\"};",
     "\treturn 45;",
     "}",
@@ -2018,7 +2014,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ (scope) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ (scope) => {",
     "    const wid = scope.widget.id;",
     "\tconsole.warn(`${wid} UPDATE02`);",
     "}",
@@ -2037,7 +2033,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "\tconsole.info(\"loc\", location);",
     "}",
     ""
@@ -2055,7 +2051,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "\tconsole.info(\"win\", window);",
     "}",
     ""
@@ -2073,7 +2069,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ () => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ () => {",
     "\tconsole.info(\"win loc\", window.location);",
     "}",
     ""
@@ -2180,8 +2176,8 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ // Header comment",
-    "({a, b}) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "// Header comment",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ ({a, b}) => {",
     "    console.info(`Something about ${a} and ${b}`);",
     "};",
     "/* Tail comment */",
@@ -2240,7 +2236,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput, other) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput, other) {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\treturn (iput.propertyName + other).toUpperCase();",
     "}",
@@ -3518,7 +3514,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput, additional) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput, additional) {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
     "\tgs.info(`transformTst:brokertran additional param '${additional}'`);",
@@ -3541,7 +3537,7 @@
     ""
    ],
    "submitted": [
-    "/* eslint-disable semi */ (iput) => {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable semi */ /* eslint-disable-line no-unused-expressions, max-len */ (iput) => {",
     "    if (!iput.propertyName) return {\"error\" : \"missing property name\"};",
     "\tgs.info(`transformTst:brokertran requested prop '${iput.propertyName}'`);",
     "\treturn `${gs.getProperty(iput.propertyName)}>`;",
@@ -3736,7 +3732,7 @@
     ""
    ],
    "submitted": [
-    "(function(iput) {  // eslint-disable-line no-unused-expressions, max-len",
+    "/* eslint-disable-line no-unused-expressions, max-len */ (function(iput) {",
     "    if (!iput.pattern) return {\"error\" : \"missing property pattern\"};",
     "\tlet x = 3;",
     "\treturn 45;",
