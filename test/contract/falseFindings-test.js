@@ -73,6 +73,29 @@ defineValidCases("sysauto_script", ["-a", "global"], [
     ["arrow function with a param", "gs.print([1].map(a => a + 1));\n", true],
 ]);
 
+const UI_ACTION = "function onClick() {\n    gsftSubmit(null, g_form.getFormElement(), 'x');\n}\n";
+defineValidCases("sys_ui_action.script", ["-a", "iso"], [
+    ["function", UI_ACTION, true],
+    ["function after a line comment", `// function onClick()\n${UI_ACTION}`],
+    ["function after a block comment", `/*\n * Handler\n */\n\n${UI_ACTION}`, true],
+    ["function after a blank line", `\n${UI_ACTION}`, true],
+]);
+defineCases("Real findings remain for sys_ui_action.script", [{
+    title: "second function that nothing calls, after a comment",
+    bug: true,
+    files: { "sys_ui_action.script/a.js": `// Handler\n${UI_ACTION}function other() {}\n` },
+    args: ["-a", "iso", "sys_ui_action.script/a.js"],
+    expect: { status: 1, stdout: [/^ +5:10 +error +'other' is defined but never used/m,
+      text => !text.includes("onClick")] },
+}, {
+    title: "finding in the appended call has the position of the function",
+    bug: true,
+    files: { "sys_ui_action.script/a.js": `// function Click()\n${
+        UI_ACTION.replace("onClick", "Click")}` },
+    args: ["-a", "iso", "-L", "(--rule,new-cap:2)", "sys_ui_action.script/a.js"],
+    expect: { status: 1, stdout: /^ +2:1 +error .*\[approximate position\] +new-cap$/m },
+}]);
+
 defineCases("Real findings remain", [
     ["missing semicolon inside a function expression",
       "(function(a) {\n    a.go()\n})\n", /^ +2:11 +warning +Missing semicolon +semi$/m],
