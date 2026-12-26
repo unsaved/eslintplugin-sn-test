@@ -515,12 +515,43 @@
     ""
    ]
   },
-  "0scripts/global/clone_cleanup_script/good.js": {
-   "status": 254,
+  "0scripts/global/clone_cleanup_script/allowedModernSyntax.js": {
+   "status": 0,
    "report": [
     ""
    ],
-   "submitted": null
+   "submitted": [
+    "var names = [\"a\", \"b\"].map(function(name) { return name + 1; });",
+    "gs.log(names.join(\"BACKTICK_REPLACEMENT\"), \"CloneCleanup\");",
+    ""
+   ]
+  },
+  "0scripts/global/clone_cleanup_script/declaredCurrent.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var current = new GlideRecord(\"sys_properties\");",
+    "if (current.get(\"name\", \"instance_name\")) gs.log(current.getValue(\"value\"), \"CloneCleanup\");",
+    ""
+   ]
+  },
+  "0scripts/global/clone_cleanup_script/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var gr = new GlideRecord(\"sys_properties\");",
+    "gr.addQuery(\"name\", \"glide.email.smtp.active\");",
+    "gr.query();",
+    "if (gr.next()) {",
+    "    gr.setValue(\"value\", \"false\");",
+    "    if (!gr.update()) gs.logError(\"Failed to disable outbound email\", \"CloneCleanup\");",
+    "}",
+    ""
+   ]
   },
   "0scripts/global/sp_widget.script/good.js": {
    "status": 0,
@@ -2346,18 +2377,70 @@
    ]
   },
   "1scripts/global/clone_cleanup_script/current.js": {
-   "status": 254,
+   "status": 1,
    "report": [
+    "",
+    "1scripts/global/clone_cleanup_script/current.js",
+    "  1:8  error  'current' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
     ""
    ],
-   "submitted": null
+   "submitted": [
+    "gs.log(current.getUniqueValue(), \"CloneCleanup\");",
+    ""
+   ]
   },
   "1scripts/global/clone_cleanup_script/es6Class.js": {
-   "status": 254,
+   "status": 1,
    "report": [
+    "",
+    "1scripts/global/clone_cleanup_script/es6Class.js",
+    "  1:29  error  Parsing error: The keyword 'class' is reserved",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
     ""
    ],
-   "submitted": null
+   "submitted": [
+    "gs.log([1, 2].includes(1) ? class {}.name : \"none\", \"CloneCleanup\");",
+    ""
+   ]
+  },
+  "1scripts/global/clone_cleanup_script/scopedLogging.js": {
+   "status": 1,
+   "report": [
+    "",
+    "1scripts/global/clone_cleanup_script/scopedLogging.js",
+    "  1:1  error  gs.debug/info/warn/error are only for scoped contexts.  Use gs.log* or gs.print  @admc.com/sn/no-log-scoped",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(\"Clone cleanup finished\");",
+    ""
+   ]
+  },
+  "1scripts/global/clone_cleanup_script/uncheckedGet.js": {
+   "status": 1,
+   "report": [
+    "",
+    "1scripts/global/clone_cleanup_script/uncheckedGet.js",
+    "  2:1  error  Check return values of GlideRecord insert, update, get, next, deleteRecord calls  @admc.com/sn/validate-gliderecord-calls",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "var gr = new GlideRecord(\"sys_properties\");",
+    "gr.get(\"name\", \"instance_name\");",
+    "gs.log(gr.getValue(\"value\"), \"CloneCleanup\");",
+    ""
+   ]
   },
   "1scripts/global/sc_cat_item_producer/otherVar.js": {
    "status": 1,
@@ -3864,6 +3947,13 @@
    ],
    "submitted": null
   },
+  "254scripts/global-es12/clone_cleanup_script/invalidAlt.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
   "254scripts/global/invalid_table/invalidTable.js": {
    "status": 254,
    "report": [
@@ -3872,6 +3962,13 @@
    "submitted": null
   },
   "254scripts/invalid/sys_script/invalidAltscope.js": {
+   "status": 254,
+   "report": [
+    ""
+   ],
+   "submitted": null
+  },
+  "254scripts/scoped-es5/clone_cleanup_script/invalidAlt.js": {
    "status": 254,
    "report": [
     ""
