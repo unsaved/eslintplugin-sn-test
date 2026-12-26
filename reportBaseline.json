@@ -478,6 +478,17 @@
     ""
    ]
   },
+  "0scripts/global/background/declaredCurrent.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var current = new GlideRecord(\"incident\");",
+    "if (current.get(\"number\", \"INC0010001\")) gs.log(current.getValue(\"short_description\"), \"BG\");",
+    ""
+   ]
+  },
   "0scripts/global/background/good.js": {
    "status": 0,
    "report": [
@@ -1255,6 +1266,17 @@
     ""
    ]
   },
+  "0scripts/scoped-es12/background/declaredCurrent.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "const current = new GlideRecord(\"incident\");",
+    "if (current.get(\"number\", \"INC0010001\")) gs.info(current.getValue(\"short_description\"));",
+    ""
+   ]
+  },
   "0scripts/scoped-es12/background/good.js": {
    "status": 0,
    "report": [
@@ -1464,6 +1486,18 @@
     "(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {",
     "    logger.info(`Input params (${current}) (${event}) (${email}) (${classifier})`);",
     "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "0scripts/scoped-es5/background/good.js": {
+   "status": 0,
+   "report": [
+    ""
+   ],
+   "submitted": [
+    "var v = \"vee\";",
+    "v += \"suffix\";",
+    "gs.info(\"{0} {1}\", \"BG\", v);",
     ""
    ]
   },
@@ -2292,6 +2326,22 @@
     "var v = \"initial\";",
     "v += \"suffix\";",
     "gs.log(v, \"logSrc\");",
+    ""
+   ]
+  },
+  "1scripts/global/background/current.js": {
+   "status": 1,
+   "report": [
+    "",
+    "1scripts/global/background/current.js",
+    "  1:8  error  'current' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.log(current.getUniqueValue(), \"BG\");",
     ""
    ]
   },
@@ -3423,6 +3473,22 @@
     ""
    ]
   },
+  "1scripts/scoped-es12/background/current.js": {
+   "status": 1,
+   "report": [
+    "",
+    "1scripts/scoped-es12/background/current.js",
+    "  1:9  error  'current' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(current.getUniqueValue());",
+    ""
+   ]
+  },
   "1scripts/scoped-es12/sp_widget.script/interpolateStr.js": {
    "status": 1,
    "report": [
@@ -3562,6 +3628,22 @@
     "\t// Implement email action here",
     "    logger.info(`Input params (${current}) (${event}) (${email}) (${classifier})`);",
     "})(current, event, email, logger, classifier);",
+    ""
+   ]
+  },
+  "1scripts/scoped-es5/background/current.js": {
+   "status": 1,
+   "report": [
+    "",
+    "1scripts/scoped-es5/background/current.js",
+    "  1:9  error  'current' is not defined  no-undef",
+    "",
+    "✖ 1 problem (1 error, 0 warnings)",
+    "",
+    ""
+   ],
+   "submitted": [
+    "gs.info(current.getUniqueValue());",
     ""
    ]
   },

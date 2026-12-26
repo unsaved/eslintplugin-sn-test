@@ -1,0 +1,1 @@
+gs.info(current.getUniqueValue());
