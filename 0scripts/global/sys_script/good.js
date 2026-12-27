@@ -9,6 +9,5 @@ gs.log(Object.keys(new sn_codesearch.CodeSearch()).length, "src");  // SIScopes
 varsAreAllowed = "a val";
 gs.log(varsAreAllowed, "2nd");
 
-con += "addition";  // Can't test for const changes
 gs.log(con, "2nd");
 })(previous, current);

@@ -7,6 +7,5 @@ var varsAreAllowed = "a val";
 gs.info(varsAreAllowed);
 
 const con = "a val";
-con += "addition";  // Can't test for const changes
 gs.info(con);
 })(previous, current);

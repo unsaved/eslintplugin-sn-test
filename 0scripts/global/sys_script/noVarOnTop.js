@@ -8,6 +8,5 @@ var varsAreAllowed = "a val";
 gs.log(varsAreAllowed, "2nd");
 
 const con = "a val";
-con += "addition";  // Can't test for const changes
 gs.log(con, "2nd");
 })(previous, current);

@@ -67,9 +67,10 @@ defineCases("Accepted and rejected source", [
         expect: { status: 0 },
     }, {
         title: "R23 legacy server script may not use let",
-        files: { "sys_script/a.js": "let a = 1;\ngs.print(a);\n" },
-        args: ["-a", "global", "sys_script/a.js"],
-        expect: { status: 1, stdout: [/Parsing error/, ONE_ERROR] },
+        bug: true,
+        files: { "sysauto_script/a.js": "let a = 1;\ngs.print(a);\n" },
+        args: ["-a", "global", "sysauto_script/a.js"],
+        expect: { status: 1, stdout: [/ES5 mode doesn't support let /, ONE_ERROR] },
     }, {
         title: "R25 custom table and alt",
         rc: { ...DEFAULT_RC, settings: { customTables: { "u_custom": ["global"] } } },
@@ -128,7 +129,7 @@ defineCases("Accepted and rejected source", [
 
 // Every mode must agree about source that can't be parsed.
 const UNPARSABLE = {
-    "R04 class in legacy script": "class A {}\n",
+    "R04 ES2016 syntax in legacy script": "gs.print(2 ** 3);\n",
     "R05 unterminated string": 'gs.print("x);\n',
     "R05 unterminated comment": "/* never ends\n",
     "R05 unfinished expression": "var a = ;\n",

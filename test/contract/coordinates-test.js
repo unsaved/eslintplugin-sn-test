@@ -237,7 +237,7 @@ defineCoordinateCases("Positions in wrapped client functions", [
     },
 ]);
 
-defineCoordinateCases("Positions in legacy code with rewritten syntax", [
+defineCoordinateCases("Positions in legacy code with ES6 features", [
     {
         title: "C14 after 'const'",
         bug: true,
@@ -289,7 +289,7 @@ defineCoordinateCases("Positions in legacy code with rewritten syntax", [
         findings: [["2:5", "no-undef", "bogus1"], ["2:17", "no-undef", "bogus2"],
           ["3:3", "no-undef", "bogus3"]],
     }, {
-        title: "C04 legacy Script Include with an insertion and all of the rewrites",
+        title: "C04 legacy Script Include with an insertion and ES6 features",
         bug: true,
         file: SI,
         args: LEGACY,
@@ -312,8 +312,8 @@ defineCoordinateCases("Positions of syntax errors", [
         bug: true,
         file: JOB,
         args: LEGACY,
-        source: "const a = 1; let b = a;\n",
-        findings: [["1:18", "none", "b"]],
+        source: "const a = 1; gs.print(a ** 2);\n",
+        findings: [["1:26", "none", "* 2"]],
     }, {
         title: "C05 unexpected end of file after an insertion on the last line",
         bug: true,
@@ -363,19 +363,19 @@ defineCoordinateCases("Positions of findings in generated code", [
         source: "const a = 1; gs.print((`x\n`), a);\n",
         findings: [["1:23", "no-extra-parens", "(`x"]],
     }, {
-        title: "C09 string that replaced a template literal",
+        title: "C09 template literal, which was formerly replaced",
         bug: true,
         file: JOB,
         args: [...LEGACY, "-L", "(--rule,quotes:[2,single])"],
         source: "const a = 1; gs.print(`x`, a);\n",
-        findings: [["~1:23", "quotes", "`x`"]],
+        findings: [["1:23", "quotes", "`x`"]],
     }, {
-        title: "C09 function that replaced an arrow function",
+        title: "C09 arrow function, which was formerly replaced",
         bug: true,
         file: JOB,
-        args: [...LEGACY, ...withRule("func-names")],
+        args: [...LEGACY, "-L", "(--rule,arrow-parens:[2,always])"],
         source: "const a = 1; [a].forEach(v => { gs.print(v); });\n",
-        findings: [["~1:26", "func-names", "v =>"]],
+        findings: [["1:26", "arrow-parens", "v =>"]],
     },
 ]);
 
