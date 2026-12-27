@@ -5,13 +5,16 @@ External tests for ESLint plugin @admc.com/eslint-plugin-sn
 
 ## Installation
 ```
-    npm i @admc.com/sn
+    npm install
 ```
 
 ## Setup
 ```
     npm run setup
 ```
+This updates directory `snglobals` from the installed eslint-plugin-sn, and generates a test for
+each sample script in the `*scripts` directories.  The number in the directory name is the expected exit
+value.  Run it again after adding samples.
 
 ## Execute tests
 ```
@@ -25,7 +28,12 @@ conditions.  They are included in `npm test`.  To run only these:
     npm run test:contract
 ```
 Titles containing `[bug in 3.20.3]` are expected to fail until eslint-plugin-sn 3.21.0.
-Set env variable `SN_PLUGIN_DIR` to run these against some other copy of the plugin.
+Set env variable `SN_PLUGIN_DIR` to run these against some other copy of the plugin.  For example
+```
+    SN_PLUGIN_DIR=/path/to/eslint-plugin-sn npm run test:contract
+```
+Each case runs snLint in its own temp directory.  `contractRunner.js` documents how to define cases.
+The scripts in `test/contract/inject/` simulate failures, such as a missing module.
 
 ## Compare reports to the baseline
 The tests check only exit values.  To also reveal changed messages, line numbers or preprocessing:
@@ -38,10 +46,21 @@ or adding samples, save new results with
 `npm run baseline:update`.
 
 ## Development
-To develop tests for eslint-plugin-sn changes that aren't yet published, you can use the npm
-link (non-global) link feature, but this has side-effects since the intermediate links is set up
-at a shared location on your computer.
-Less invasive is to just manually wipe the subdirectory node_modules/@admc.com/eslint-plugin-sn/
-and replace it with a symlink (or copy) of the development eslint-plugin-sn project directory.
-Be aware that "npm update" will wipe the sym link and replace it with what is found from a
-regular module resolution.
+There are two ways to test eslint-plugin-sn changes that aren't yet published.
+
+While developing, set `SN_PLUGIN_DIR` to the eslint-plugin-sn project directory, as described above.
+That applies to the contract tests and the baseline, but not to the tests of the sample scripts,
+which always use the installed plugin.
+
+Before publishing, install the package that would be published, and run all of the tests:
+```
+    (cd /path/to/eslint-plugin-sn && npm pack --pack-destination /tmp)
+    npm install --no-save /tmp/admc.com-eslint-plugin-sn-VERSION.tgz
+    npm test
+```
+This also reveals files that are missing from the package.  To go back to the published version, run
+`npm ci`.
+
+Don't use `npm link` or a symlink in `node_modules`.  These test the project directory rather than
+the package, and Node.js then finds the plugin's dependencies in the plugin's own project instead of
+here.
