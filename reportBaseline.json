@@ -1,5 +1,5 @@
 {
- "version": "3.20.3",
+ "version": "3.21.0",
  "samples": {
   "0scripts/all/sp_widget.client_script/cleanedBoilerplate.js": {
    "status": 0,
@@ -2884,7 +2884,7 @@
    "report": [
     "",
     "1scripts/global/sys_script_include/noGsNow.js",
-    "  1:8  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
+    "  1:8  error  Use 'new GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
     "",
@@ -3663,7 +3663,7 @@
    "report": [
     "",
     "1scripts/scoped-es12/sys_script_include/gsNow.js",
-    "  1:22  error  Use 'now GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
+    "  1:22  error  Use 'new GlideDate().getDisplayValue()' instead of deprecated 'gs.now()'  @admc.com/sn/no-gs-now",
     "",
     "✖ 1 problem (1 error, 0 warnings)",
     "",
