@@ -13,8 +13,8 @@ External tests for ESLint plugin @admc.com/eslint-plugin-sn
     npm run setup
 ```
 This updates directory `snglobals` from the installed eslint-plugin-sn, and generates a test for
-each sample script in the `*scripts` directories.  The number in the directory name is the expected exit
-value.  Run it again after adding samples.
+each sample script in the `*scripts` directories.  The number in the directory name is the expected
+exit value.  Run it again after adding samples.
 
 ## Execute tests
 ```
@@ -27,7 +27,8 @@ conditions.  They are included in `npm test`.  To run only these:
 ```
     npm run test:contract
 ```
-Titles containing `[bug in 3.20.3]` are expected to fail until eslint-plugin-sn 3.21.0.
+Titles containing `[bug in 3.20.3]` mark the cases that eslint-plugin-sn 3.20.3 fails.  They must
+pass with 3.21.0 and later.
 Set env variable `SN_PLUGIN_DIR` to run these against some other copy of the plugin.  For example
 ```
     SN_PLUGIN_DIR=/path/to/eslint-plugin-sn npm run test:contract
