@@ -449,28 +449,43 @@ defineCoordinateCases("Positions in sa_pattern files", [
         source: PATTERN_SOURCE,
         findings: [["3:36", "no-undef", "bogus1"], ["4:2", "no-undef", "bogus2"],
           ["6:21", "no-undef", "bogus3"]],
+        name: path.normalize("sa_pattern/all/a.js"),
     },
 ]);
 
 const NAME_SOURCE = "bogus1();\n";
 const NAME_FINDINGS = [["1:1", "no-undef", "bogus1"]];
-defineCoordinateCases("File names in reports", [
-    ["default", "sys_script/a.js"],
-    ["explicit alt", "fm/si.d/a.js", ["-t", "sys_script", "-a", "scoped-es12"]],
-    ["name with spaces", "my dir/sys_script/a b.js"],
-    ["name that HTML must escape", "a & b/sys_script/a.js"],
-    ["leading ./", "./sys_script/a.js"],
-    ["-p label", "no/such/sys_script/label.js", ["-p"], true],
-].map(([title, file, args, stdin]) => ({
+// Reports must show the pseudopath, because users need to see the table and alt
+defineCoordinateCases("Names in reports", [
+    ["default alt", "sys_script/a.js", "sys_script/global/a.js"],
+    ["explicit table and alt", "fm/si.d/a.js", "sys_script/scoped-es12/a.js",
+      ["-t", "sys_script", "-a", "scoped-es12"]],
+    ["name with spaces", "my dir/sys_script/a b.js", "sys_script/global/a b.js"],
+    ["name that HTML must escape", "sys_script/a & b.js", "sys_script/global/a & b.js"],
+    ["leading ./", "./sys_script/a.js", "sys_script/global/a.js"],
+    ["-p label", "no/such/sys_script/label.js", "sys_script/global/label.js", ["-p"], true],
+    ["-p label for a MID script", "label.js", "ecc_agent_script_include/all/label.js",
+      ["-p", "-t", "ecc_agent_script_include"], true],
+].map(([title, file, name, args, stdin]) => ({
     title: `C10 ${title}`,
-    bug: true,
     file,
     args,
     stdin,
     source: NAME_SOURCE,
     findings: NAME_FINDINGS,
-    name: file,
+    name: path.normalize(name),
 })));
+
+describe("Names in HTML reports without findings", () => {
+    for (const [title, file, name, args = [], stdin = false] of [
+        ["file", "x/sys_script/a.js", "sys_script/global/a.js"],
+        ["-p label", "label.js", "sys_script/scoped-es12/label.js",
+          ["-p", "-t", "sys_script", "-a", "scoped-es12"], true],
+    ]) it(`C10 ${title}`, () => runCase({
+        file, args, stdin, source: 'gs.nil("x");\n', findings: [], status: 0,
+        name: path.normalize(name),
+    }, true));
+});
 
 describe("Reports of several files", () => {
     const withWorkspace = async (files, callback) => {
@@ -488,10 +503,13 @@ describe("Reports of several files", () => {
         "z/sys_script_include/Other.js": "bogus1();\n",
     };
     const EXPECTED = [
-        { name: "x/sys_script_include/Testing.js", findings: ["1:37 no-undef"] },
-        { name: "y/sys_script_include/Testing.js", findings: ["2:38 no-undef"] },
-        { name: "z/sys_script_include/Other.js", findings: ["1:1 no-undef"] },
-    ];
+        ["Testing.js", "1:37 no-undef"],
+        ["Testing.js", "2:38 no-undef"],
+        ["Other.js", "1:1 no-undef"],
+    ].map(([baseName, finding]) => ({
+        name: path.join("sys_script_include/scoped-es12", baseName),
+        findings: [finding],
+    }));
 
     it(`C12 each has its own name and positions ${BUG_TAG}`, () =>
         withWorkspace(FILES, async workspace => {
@@ -505,11 +523,11 @@ describe("Reports of several files", () => {
           await workspace.snLint([...SI_MODERN, "-I", ...Object.keys(FILES)]),
           { status: 3, stdout: "3\n0\n3\n" })));
 
-    it(`C10 an absolute path ${BUG_TAG}`, () =>
+    it("C10 an absolute path", () =>
         withWorkspace(FILES, async workspace => {
             const file = workspace.path("z/sys_script_include/Other.js");
             const { stdout } = await workspace.snLint([...SI_MODERN, file]);
-            assert.deepStrictEqual(parseTextReport(stdout), [{ ...EXPECTED[2], name: file }]);
+            assert.deepStrictEqual(parseTextReport(stdout), [EXPECTED[2]]);
         }));
 
     it(`C11 merged HTML has every name and position ${BUG_TAG}`, () =>
